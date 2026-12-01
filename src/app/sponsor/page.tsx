@@ -18,7 +18,6 @@ export default function SponsorPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow">Sponsorship · AI InfraNext | Malaysia 2027</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>Be in the room where enterprise infrastructure gets specified</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6, marginBottom: "28px" }}>
               Malaysia approved US$22.8B in data-centre and cloud investments in the first half of 2026 alone. The enterprise workloads, compute architectures, power strategies and security frameworks that will define that capacity are being decided now.
@@ -73,7 +72,6 @@ export default function SponsorPage() {
 
         <section className="section section-light">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Target Mapping</div>
             <h2>Find your row</h2>
             <p>Identify your category to see the exact buyer personas and procurement committees you will engage at the summit.</p>
 

@@ -45,7 +45,6 @@ export default function AboutPage() {
           </div>
           <div className="hero-overlay" style={{ zIndex: 1 }}></div>
           <div className="container" style={{ position: "relative", zIndex: 2 }}>
-            <div className="eyebrow">About</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>From infrastructure capacity to enterprise value</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6 }}>
               Malaysia has approved tens of billions in data-centre and cloud investments. AI InfraNext exists for the executive decisions that connect that capacity to enterprise production.
@@ -82,7 +81,6 @@ export default function AboutPage() {
         {/* S4 · The market case — four sub-sections */}
         <section className="section section-light">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Market Foundation</div>
             <h2>Why Malaysia, why now</h2>
             <p style={{ marginBottom: "32px" }}>
               Four forces are converging simultaneously: institutionalised national AI policy, hyperscale digital infrastructure approvals, severe power and cooling requirements, and a deep industrial and semiconductor demand base.
@@ -90,7 +88,6 @@ export default function AboutPage() {
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "24px", marginBottom: "36px" }}>
               <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">4.1 Policy Execution</span>
                 <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Policy is moving from ambition to execution</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
                   With the establishment of AI Malaysia Berhad as the national lead agency and the publication of the National AI Action Plan 2026–2030, Malaysia&apos;s policy framework has shifted toward concrete implementation. Supported by the National Cloud Computing Policy (NCCP) and the Cyber Security Act 2024, governance is being translated into clear operational and procurement rules.
@@ -98,7 +95,6 @@ export default function AboutPage() {
               </div>
 
               <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">4.2 Capital Deployment</span>
                 <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Capital and capacity are moving into construction</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
                   According to MIDA, Malaysia approved approximately RM184.7 billion (US$91.8B equivalent) in data-centre-related investments from 2021 through 1H 2026. In the first half of 2026 alone, data-centre and cloud-computing projects accounted for US$22.8 billion equivalent — representing close to 44% of all approved investments across all sectors.
@@ -106,7 +102,6 @@ export default function AboutPage() {
               </div>
 
               <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">4.3 Physical Constraints</span>
                 <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Power and cooling have become strategic priorities</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
                   At year-end 2025, Tenaga Nasional Berhad (TNB) recorded approximately 850MW of actual connected data centre load utilisation, with 35 projects representing roughly 4.5GW of total maximum demand in the connected pipeline. Securing high-density power supply, expanding renewable energy access, and deploying liquid cooling have become boardroom-level decisions.
@@ -114,7 +109,6 @@ export default function AboutPage() {
               </div>
 
               <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">4.4 Industrial Demand</span>
                 <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Industrial and semiconductor depth creates real demand</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
                   Malaysia&apos;s deep semiconductor, packaging and electronics manufacturing base provides an immediate pool of compute-intensive, real-world AI workloads. Under the National Semiconductor Strategy and smart-factory initiatives targeting 3,000 smart facilities by 2030, production-scale AI is an industrial imperative rather than a theoretical exercise.
@@ -178,7 +172,6 @@ export default function AboutPage() {
         {/* S6 · Four Pillars Expanded */}
         <section className="section section-light">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Pillars</div>
             <h2>Programme architecture</h2>
             <p style={{ marginBottom: "28px" }}>Four decisions spanning the entire infrastructure stack, running across two intensive days.</p>
 

@@ -17,7 +17,6 @@ export default function MediaAccreditationPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Media</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Apply for media accreditation</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Accreditation for working journalists, editors and broadcasters covering AI InfraNext | Malaysia 2027. Applications are reviewed and confirmed ahead of the summit.

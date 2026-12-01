@@ -19,11 +19,6 @@ export default function SpeakingShowcase() {
 
           {/* Left: Editorial Content */}
           <div className="speaking-content">
-            <div className="eyebrow eyebrow-dark">
-              <span className="eyebrow-beacon" aria-hidden="true"></span>
-              Speaking
-            </div>
-
             <h2 className="speaking-heading">
               If you are putting AI into production, we want you on the stage
             </h2>

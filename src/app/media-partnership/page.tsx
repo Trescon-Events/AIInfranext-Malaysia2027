@@ -17,7 +17,6 @@ export default function MediaPartnershipPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Media partnership</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Partner with us on coverage</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Reach senior enterprise, government and infrastructure leaders across Malaysia and the ASEAN region. Tell us about your publication and we will come back with a partnership that fits.

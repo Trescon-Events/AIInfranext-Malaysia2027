@@ -17,7 +17,6 @@ export default function SponsorEnquiryPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Sponsorship</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Talk to us about sponsorship</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Tell us who you are trying to reach at AI InfraNext | Malaysia 2027 and we will come back within one working day with the options that fit your objectives.

@@ -17,7 +17,6 @@ export default function CxoBoardroomPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow">CXO Boardroom Partner</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>
               A keynote reaches a room.<br />
               A boardroom reaches an account list.
@@ -56,7 +55,6 @@ export default function CxoBoardroomPage() {
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "20px", marginBottom: "32px" }}>
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">01 Context</span>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>You set the context</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
                   A senior executive from your organisation delivers the opening address inside the session. This takes place within the boardroom, not on the main stage.
@@ -64,7 +62,6 @@ export default function CxoBoardroomPage() {
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">02 Discussion</span>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>You moderate</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
                   Partner-moderated peer discussion rather than a vendor pitch. The format is tailored to the architectural questions you need answered.
@@ -72,7 +69,6 @@ export default function CxoBoardroomPage() {
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">03 Curation</span>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>We curate the table</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
                   Attendees selected against your preferred target sectors, organisations and seniority levels, drawn from the verified delegate base.
@@ -80,7 +76,6 @@ export default function CxoBoardroomPage() {
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <span className="eyebrow eyebrow-dark">04 Intelligence</span>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>You keep the room</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
                   Post-event delegate details for every participant: name, designation and organisation.

@@ -16,7 +16,6 @@ export default function PrivacyPage() {
 
       <main className="section section-light" style={{ padding: "64px 0" }}>
         <div className="container-narrow">
-          <div className="eyebrow eyebrow-dark">Compliance &amp; Data Governance</div>
           <h1 style={{ marginBottom: "24px" }}>Privacy Policy &amp; PDPA Compliance</h1>
 
           <p>

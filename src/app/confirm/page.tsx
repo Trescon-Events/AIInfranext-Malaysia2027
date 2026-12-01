@@ -42,7 +42,6 @@ export default function ConfirmPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow" style={{ color: "var(--aqua)" }}>Delegate Pass · Complimentary</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Confirm your place</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Your place at AI InfraNext | Malaysia 2027 has been reserved. Complete the details below and your Delegate Pass will be issued directly.

@@ -18,7 +18,6 @@ export default function BusinessPassPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Business Pass · USD 499</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Buy a Business Pass</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Full access to both days of AI InfraNext | Malaysia 2027 for technology providers, service partners and consultancies, and for professionals outside the invitation criteria.

@@ -27,11 +27,6 @@ export default function ExecutiveBriefingBand() {
           <div className="briefing-panel-inner">
             {/* Left: Editorial Overview */}
             <div className="briefing-copy">
-              <div className="briefing-badge">
-                <span className="briefing-badge-dot" aria-hidden="true"></span>
-                Executive Briefing
-              </div>
-
               <h2 className="briefing-heading">Follow the build</h2>
 
               <p className="briefing-lead">

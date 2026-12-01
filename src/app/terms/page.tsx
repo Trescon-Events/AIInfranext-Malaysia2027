@@ -16,7 +16,6 @@ export default function TermsPage() {
       <main>
         <section className="section section-light" style={{ padding: '64px 0 96px' }}>
           <div className="container-narrow">
-            <div className="eyebrow eyebrow-dark">Event Governance</div>
             <h1 style={{ marginBottom: '24px' }}>Terms and Conditions</h1>
 
             <p style={{ fontSize: '16px', lineHeight: 1.7, marginBottom: '24px' }}>

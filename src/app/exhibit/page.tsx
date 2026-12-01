@@ -18,7 +18,6 @@ export default function ExhibitPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow">Exhibit · AI InfraNext | Malaysia 2027</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>
               Same room. Same enterprise buyers.<br />
               Entry-level investment.

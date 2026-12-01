@@ -18,7 +18,6 @@ export default function AgendaPage() {
       <main>
         <section className="section section-dark dark-grid stage-spotlight" style={{ overflow: "hidden" }}>
           <div className="container" style={{ position: "relative", zIndex: 2 }}>
-            <div className="eyebrow">Agenda</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "16px" }}>Two days, four decisions</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6, marginBottom: "28px" }}>
               The full programme for AI InfraNext | Malaysia 2027 will be published as sessions are confirmed.
@@ -37,7 +36,6 @@ export default function AgendaPage() {
 
         <section className="section section-wash">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Programme Pillars</div>
             <h2>Core decisions governing the summit</h2>
             <p style={{ marginBottom: "32px" }}>Every session on the agenda maps directly to one of four infrastructure decisions:</p>
 
@@ -51,7 +49,6 @@ export default function AgendaPage() {
 
         <section className="section section-light" style={{ textAlign: "center" }}>
           <div className="container-narrow">
-            <div className="eyebrow eyebrow-dark">Stay Informed</div>
             <h2>Receive agenda updates directly</h2>
             <p style={{ maxWidth: "68ch", margin: "0 auto 24px" }}>
               Register your interest or apply for a Delegate Pass to receive session publications, speaker additions, and detailed briefing documents.

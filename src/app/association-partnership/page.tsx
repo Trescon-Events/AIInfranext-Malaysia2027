@@ -17,7 +17,6 @@ export default function AssociationPartnershipPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Association partnership</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Bring your members into the room</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               We work with industry associations, engineering bodies and ecosystem organisations to connect members with the decisions shaping Malaysia&apos;s AI infrastructure. Tell us about yours.

@@ -17,7 +17,6 @@ export default function SponsorsPartnersPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow">Sponsors and partners</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "16px" }}>The organisations backing Malaysia&apos;s AI infrastructure</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6, marginBottom: "28px" }}>
               Technology providers, operators and institutions supporting AI InfraNext | Malaysia 2027.
@@ -40,43 +39,36 @@ export default function SponsorsPartnersPage() {
 
         <section className="section section-wash">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Partnership Framework</div>
             <h2>Summit partner tiers</h2>
             <p style={{ marginBottom: "32px" }}>Structured tiers aligning category leaders with Malaysia&apos;s enterprise workload procurement committees.</p>
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "20px" }}>
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--cyan)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow" style={{ color: "var(--cyan)", marginBottom: "6px" }}>Tier 01</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>Lead Partner</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Sole principal summit partner. Exclusive CXO Boardroom and dominant stage presence.</p>
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--cobalt)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow eyebrow-dark" style={{ marginBottom: "6px" }}>Tier 02</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>Platinum Partners</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Keynote address, executive panel seats, and advance delegate registration visibility.</p>
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--grey)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow eyebrow-dark" style={{ marginBottom: "6px" }}>Tier 03</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>Gold Partners</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Plenary keynote presentation and curated target account acquisition.</p>
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--line)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow eyebrow-dark" style={{ marginBottom: "6px" }}>Tier 04</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>Silver &amp; Bronze</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Panel authority, exhibition showcase and brand integration across all materials.</p>
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--cyan)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow" style={{ color: "var(--cyan)", marginBottom: "6px" }}>Dedicated Session</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>CXO Boardroom Partners</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Closed-door roundtable with up to 15 qualified enterprise decision-makers.</p>
               </div>
 
               <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderTop: "4px solid var(--grey)", padding: "24px", borderRadius: "var(--radius)" }}>
-                <div className="eyebrow eyebrow-dark" style={{ marginBottom: "6px" }}>Exhibition</div>
                 <h3 style={{ fontSize: "18px", color: "var(--navy)", marginBottom: "8px" }}>Exhibitors</h3>
                 <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Direct floor presence connecting hardware, software and services to 500+ delegates.</p>
               </div>
@@ -86,7 +78,6 @@ export default function SponsorsPartnersPage() {
 
         <section className="section section-light" style={{ textAlign: "center" }}>
           <div className="container-narrow">
-            <div className="eyebrow eyebrow-dark">Commercial Engagement</div>
             <h2>Join Malaysia&apos;s AI infrastructure ecosystem</h2>
             <p style={{ maxWidth: "68ch", margin: "0 auto 24px" }}>
               Explore how partnership packages place your infrastructure solutions directly in front of the executives specifying enterprise compute and cloud in Malaysia.

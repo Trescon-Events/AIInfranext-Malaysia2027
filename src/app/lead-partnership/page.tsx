@@ -17,7 +17,6 @@ export default function LeadPartnershipPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow">Lead partnership · One position</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>
               There is one Lead Sponsor at AI InfraNext Malaysia.<br />
               <span style={{ color: "var(--aqua)" }}>It has not been taken.</span>

@@ -17,7 +17,6 @@ export default function SpeakPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Speaking</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Apply to speak</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               We are looking for leaders running live infrastructure deployments: named builds, power constraints, compute architectures and production trade-offs. Tell us what you would bring to the stage.

@@ -42,7 +42,6 @@ export default function InvitationPage() {
       <main>
         <section className="section section-dark">
           <div className="container">
-            <div className="eyebrow" style={{ color: "var(--aqua)" }}>By invitation</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>
               You have been invited to AI InfraNext | Malaysia 2027
             </h1>

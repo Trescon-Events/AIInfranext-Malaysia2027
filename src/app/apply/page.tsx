@@ -19,7 +19,6 @@ export default function ApplyPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow" style={{ color: "var(--aqua)" }}>Delegate Pass · Complimentary</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Apply for a Delegate Pass</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Delegate places are reviewed by the steering committee and confirmed on the strength of your role and infrastructure mandate. Complete the application below and we will follow up within two working days.

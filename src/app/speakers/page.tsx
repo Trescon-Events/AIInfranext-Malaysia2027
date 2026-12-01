@@ -19,7 +19,6 @@ export default function SpeakersPage() {
       <main>
         <section className="section section-dark dark-grid stage-spotlight" style={{ overflow: "hidden" }}>
           <div className="container" style={{ position: "relative", zIndex: 2 }}>
-            <div className="eyebrow">Speakers</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "16px" }}>The leaders putting AI into production</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6, marginBottom: "28px" }}>
               Enterprise, government and infrastructure leaders taking the stage at AI InfraNext | Malaysia 2027.
@@ -42,7 +41,6 @@ export default function SpeakersPage() {
 
         <section className="section section-wash">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Stage Lineage Preview</div>
             <h2>Verified speaker faculty architecture</h2>
             <p style={{ marginBottom: "28px" }}>
               Leaders who have addressed Trescon&apos;s summit series in Malaysia, demonstrating the level of seniority convened on our stages.
@@ -54,7 +52,6 @@ export default function SpeakersPage() {
 
         <section id="speaker-onboarding" className="section section-dark">
           <div className="container-narrow">
-            <div className="eyebrow" style={{ textAlign: "center", marginBottom: "8px" }}>Speaker Faculty</div>
             <h2 style={{ color: "#FFFFFF", textAlign: "center", marginBottom: "12px" }}>Speaker onboarding</h2>
             <p style={{ textAlign: "center", color: "#94A3B8", maxWidth: "600px", margin: "0 auto 32px" }}>
               Join the distinguished faculty of AI InfraNext | Malaysia 2027. Submit your speaker onboarding details below.

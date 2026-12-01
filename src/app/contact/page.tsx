@@ -17,7 +17,6 @@ export default function ContactPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Contact</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Get in touch</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               For anything not covered elsewhere on the site. Tell us what you need and we will connect you with the right team.

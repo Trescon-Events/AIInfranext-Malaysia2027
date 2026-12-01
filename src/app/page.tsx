@@ -125,10 +125,6 @@ export default function HomePage() {
           </div>
           <div className="hero-overlay"></div>
           <div className="container hero-content">
-            <div className="eyebrow" style={{ marginBottom: "16px" }}>
-              <span className="eyebrow-beacon"></span>
-              <span>Executive AI infrastructure summit</span>
-            </div>
             <h1 className="hero-h1">Where AI infrastructure meets enterprise demand</h1>
             <div className="meta-line" style={{ marginBottom: "28px" }}>
               <span className="eyebrow-beacon"></span>
@@ -180,7 +176,6 @@ export default function HomePage() {
         {/* S6 · Stage Faculty / Speakers (Placed directly after the Agenda / Pillars as instructed) */}
         <section className="section section-wash">
           <div className="container">
-            <div className="eyebrow">Track record</div>
             <h2>Previously on our stages</h2>
             <p style={{ marginBottom: "28px" }}>Leaders who have taken the stage across Trescon&apos;s summit series in Malaysia.</p>
 
@@ -200,7 +195,6 @@ export default function HomePage() {
         {/* S7 · Who is in the room ("Five groups. One shared build.") */}
         <section className="section section-light" id="section-constituencies">
           <div className="container">
-            <div className="eyebrow eyebrow-dark">Who is in the room</div>
             <h2>Five groups. One shared build.</h2>
             <p style={{ maxWidth: "760px", marginBottom: "36px", fontSize: "16px", color: "var(--grey)", lineHeight: 1.6 }}>
               The summit convenes the interlocking ecosystem that decides, operates and funds production AI infrastructure in Malaysia.
@@ -278,7 +272,6 @@ export default function HomePage() {
         <section className="section section-wash" id="faq">
           <div className="container">
             <div style={{ textAlign: "center", maxWidth: "900px", margin: "0 auto" }}>
-              <div className="eyebrow">FAQ</div>
               <h2 style={{ textAlign: "center" }}>Frequently asked questions</h2>
               <p style={{ margin: "0 auto 32px", textAlign: "center" }}>
                 Direct answers on participation, programme scope and qualifications.

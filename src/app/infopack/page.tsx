@@ -17,7 +17,6 @@ export default function InfopackPage() {
       <main>
         <section className="section section-dark" style={{ padding: "56px 0" }}>
           <div className="container-narrow">
-            <div className="eyebrow">Sponsorship infopack</div>
             <h1 style={{ color: "#FFFFFF", marginBottom: "14px" }}>Request the infopack</h1>
             <p style={{ fontSize: "16px", color: "#C9DCEC", lineHeight: 1.6 }}>
               Full details on sponsorship, exhibition and boardroom participation at AI InfraNext | Malaysia 2027, including inclusions and investment levels. Sent directly to you.
