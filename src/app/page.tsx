@@ -12,6 +12,8 @@ import TwoDoorAttendance from "@/components/TwoDoorAttendance";
 import SpeakerCarousel from "@/components/SpeakerCarousel";
 import OrgLogoWall from "@/components/OrgLogoWall";
 import CtaTwinBands from "@/components/CtaTwinBands";
+import SpeakingShowcase from "@/components/SpeakingShowcase";
+import ExecutiveBriefingBand from "@/components/ExecutiveBriefingBand";
 import FaqAccordion from "@/components/FaqAccordion";
 
 export default function HomePage() {
@@ -267,43 +269,10 @@ export default function HomePage() {
         <CtaTwinBands />
 
         {/* S11 · Speak at the summit */}
-        <section className="section section-wash">
-          <div className="container">
-            <div className="eyebrow">Speaking</div>
-            <h2>If you are putting AI into production, we want you on the stage</h2>
-            <p style={{ maxWidth: "72ch", marginBottom: "24px" }}>
-              We are looking for leaders running live infrastructure deployments: named enterprise builds, accelerated compute architectures, grid constraints, and decisions that required hard trade-offs.
-            </p>
-            <Link href="/speak/" className="btn btn-outline">
-              Apply to speak →
-            </Link>
-          </div>
-        </section>
+        <SpeakingShowcase />
 
         {/* S12 · Stay updated */}
-        <section className="section section-light">
-          <div className="container">
-            <div className="eyebrow eyebrow-dark">Executive Briefing</div>
-            <h2>Follow the build</h2>
-            <p style={{ maxWidth: "72ch", marginBottom: "28px" }}>
-              Executive briefings and market analysis on the infrastructure decisions moving Malaysia&apos;s AI deployment from announced to operational.
-            </p>
-
-            <form style={{ display: "flex", flexWrap: "wrap", gap: "12px", maxWidth: "600px", marginBottom: "20px" }}>
-              <input type="email" className="form-control" placeholder="Work email" required style={{ flex: 1, minWidth: "240px" }} />
-              <button type="submit" className="btn btn-primary">
-                Subscribe
-              </button>
-            </form>
-            <div style={{ fontSize: "12px", color: "var(--grey)" }}>
-              No marketing noise. Unsubscribe at any time. Read our{" "}
-              <Link href="/privacy/" style={{ color: "var(--cobalt)", textDecoration: "underline" }}>
-                privacy policy
-              </Link>
-              .
-            </div>
-          </div>
-        </section>
+        <ExecutiveBriefingBand />
 
         {/* S13 · FAQ */}
         <section className="section section-wash" id="faq">
