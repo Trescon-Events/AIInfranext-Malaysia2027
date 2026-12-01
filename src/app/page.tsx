@@ -277,9 +277,13 @@ export default function HomePage() {
         {/* S13 · FAQ */}
         <section className="section section-wash" id="faq">
           <div className="container">
-            <div className="eyebrow">FAQ</div>
-            <h2>Frequently asked questions</h2>
-            <p style={{ marginBottom: "32px" }}>Direct answers on participation, programme scope and qualifications.</p>
+            <div style={{ textAlign: "center", maxWidth: "900px", margin: "0 auto" }}>
+              <div className="eyebrow">FAQ</div>
+              <h2 style={{ textAlign: "center" }}>Frequently asked questions</h2>
+              <p style={{ margin: "0 auto 32px", textAlign: "center" }}>
+                Direct answers on participation, programme scope and qualifications.
+              </p>
+            </div>
 
             <FaqAccordion />
           </div>
