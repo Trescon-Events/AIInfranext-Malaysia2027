@@ -122,7 +122,11 @@ export default function StatRow({ overlap = false }: StatRowProps) {
             boxShadow: "0 20px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(46, 232, 209, 0.2)",
           }}
         >
-          <div className="hairline-light-sweep" style={{ height: "2px", width: "100%", gridColumn: "1 / -1", opacity: 0.9 }}></div>
+          <span
+            aria-hidden="true"
+            className="hairline-light-sweep"
+            style={{ position: "absolute", top: 0, left: 0, right: 0, height: "2px", opacity: 0.9, pointerEvents: "none" }}
+          ></span>
           {stats.map((s, idx) => (
             <div key={idx} className="stat-item" style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", padding: "24px 16px" }}>
               <div style={{ marginBottom: "10px", display: "flex", alignItems: "center", justifyContent: "center" }}>
