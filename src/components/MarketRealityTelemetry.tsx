@@ -30,15 +30,18 @@ export default function MarketRealityTelemetry() {
               Malaysia AI Infrastructure // Market Reality
             </div>
             <h2 className="hero-headline">
-              Malaysia has secured immense digital infrastructure commitments.<br />
-              <span>The challenge now is turning capacity into enterprise value.</span>
+              Malaysia has secured significant digital infrastructure commitments.<br />
+              <span>The next opportunity lies in building, scaling and optimising infrastructure to meet growing enterprise AI demand.</span>
             </h2>
-            <p className="hero-subhead">
-              Announcing gigawatts is easy. Running enterprise AI is where the value is unlocked. AI InfraNext connects infrastructure capacity with real enterprise production workloads.
+            <p className="hero-subhead" style={{ maxWidth: "520px", marginBottom: "14px" }}>
+              As enterprise AI workloads grow in scale and complexity, decisions around compute, cloud architecture, data centre capacity, power, cooling, connectivity and infrastructure resilience become increasingly critical.
+            </p>
+            <p className="hero-subhead" style={{ maxWidth: "520px", marginBottom: "28px" }}>
+              AI InfraNext connects the organisations building and supplying AI infrastructure with those responsible for procuring, operating and scaling it.
             </p>
           </div>
 
-          <div className="hero-footer">
+          <div className="hero-footer" style={{ color: "#94A3B8" }}>
             <span>TNB Integrated Annual Report 2025</span>
             <span>Sources: <strong>MIDA · TNB · DOSM</strong></span>
           </div>
