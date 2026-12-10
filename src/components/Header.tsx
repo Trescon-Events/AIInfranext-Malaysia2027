@@ -95,11 +95,6 @@ export default function Header() {
                 </Link>
               </li>
               <li className="dropdown-item">
-                <Link href="/exhibit" onClick={() => setMobileMenuOpen(false)}>
-                  <span>Exhibit</span> <span className="dest-label">LP4</span>
-                </Link>
-              </li>
-              <li className="dropdown-item">
                 <Link href="/apply" onClick={() => setMobileMenuOpen(false)}>
                   <span>Delegate</span> <span className="dest-label">Apply</span>
                 </Link>

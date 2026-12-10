@@ -62,7 +62,6 @@ export default function Footer() {
             <h4>Get involved</h4>
             <ul>
               <li><Link href="/sponsor/">Sponsor</Link></li>
-              <li><Link href="/exhibit/">Exhibit</Link></li>
               <li><Link href="/cxo-boardroom/">CXO Boardroom</Link></li>
               <li><Link href="/media-partnership/">Media partnership</Link></li>
               <li><Link href="/association-partnership/">Association partnership</Link></li>
