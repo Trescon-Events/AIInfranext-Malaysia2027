@@ -152,12 +152,6 @@ export default function WhyMalaysiaForces() {
                   <li className="wmwn-bullet-item">
                     <span className="wmwn-bullet-dot"></span>
                     <div className="wmwn-bullet-text">
-                      <strong>AI Malaysia Berhad:</strong> Lead national agency under the Ministry of Digital.
-                    </div>
-                  </li>
-                  <li className="wmwn-bullet-item">
-                    <span className="wmwn-bullet-dot"></span>
-                    <div className="wmwn-bullet-text">
                       <strong>Cyber Security Act 2024:</strong> Enforceable NCII compliance and audit standards.
                     </div>
                   </li>
