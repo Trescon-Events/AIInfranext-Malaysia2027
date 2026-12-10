@@ -31,12 +31,31 @@ export default function FormCard({
 
   if (submitted) {
     return (
-      <div className="form-card" style={{ textAlign: "center", background: "#EAF6F0", border: "1px solid #1F6B45" }}>
-        <div style={{ fontFamily: "var(--mono)", fontSize: "12px", fontWeight: 700, textTransform: "uppercase", color: "#1F6B45", marginBottom: "8px" }}>
+      <div
+        className="form-card"
+        style={{
+          textAlign: "center",
+          background: "#0B111E",
+          border: "1px solid rgba(46, 232, 209, 0.4)",
+        }}
+      >
+        <div
+          style={{
+            fontFamily: "var(--mono)",
+            fontSize: "12px",
+            fontWeight: 700,
+            textTransform: "uppercase",
+            letterSpacing: "0.1em",
+            color: "var(--aqua)",
+            marginBottom: "8px",
+          }}
+        >
           Submission Received
         </div>
-        <h3 style={{ color: "#1F6B45", fontSize: "20px", marginBottom: "8px" }}>Thank you for your submission</h3>
-        <p style={{ color: "#1F6B45", fontSize: "14px", margin: 0 }}>
+        <h3 style={{ color: "#FFFFFF", fontSize: "22px", fontWeight: 700, marginBottom: "8px" }}>
+          Thank you for your submission
+        </h3>
+        <p style={{ color: "#CBD5E1", fontSize: "14px", margin: "0 auto", textAlign: "center" }}>
           Your details have been securely recorded. Our team will review your enquiry and follow up within the specified timeframe.
         </p>
       </div>
@@ -45,8 +64,12 @@ export default function FormCard({
 
   return (
     <div className="form-card">
-      <h2 style={{ marginBottom: "10px" }}>{title}</h2>
-      <p style={{ fontSize: "14px", color: "var(--grey)", marginBottom: "28px" }}>{subtitle}</p>
+      <h2 style={{ color: "#FFFFFF", fontSize: "24px", fontWeight: 700, marginBottom: "8px", lineHeight: 1.25 }}>
+        {title}
+      </h2>
+      <p style={{ fontSize: "14px", color: "#94A3B8", marginBottom: "28px", lineHeight: 1.55, maxWidth: "none" }}>
+        {subtitle}
+      </p>
 
       <form onSubmit={handleSubmit}>
         {children}
@@ -59,7 +82,7 @@ export default function FormCard({
           {submitting ? "Submitting..." : submitText}
         </button>
         {followUpNote && (
-          <div style={{ textAlign: "center", fontSize: "12px", color: "var(--grey)", marginTop: "12px" }}>
+          <div style={{ textAlign: "center", fontSize: "12px", color: "#94A3B8", marginTop: "14px" }}>
             {followUpNote}
           </div>
         )}
