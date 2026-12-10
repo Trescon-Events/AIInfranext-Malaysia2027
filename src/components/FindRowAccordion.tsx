@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 
 interface Track {
   id: string;
@@ -148,9 +149,9 @@ export default function FindRowAccordion() {
                 <div className="mm-mandate-note">
                   <strong>Vetted Access:</strong> All delegate buyers hold active deployment budgets.
                 </div>
-                <a href="#prospectus-form" className="mm-cta-link">
+                <Link href="/sponsor-enquiry/" className="mm-cta-link">
                   Request Track Prospectus →
-                </a>
+                </Link>
               </div>
             </div>
           </div>
