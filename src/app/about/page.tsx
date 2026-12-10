@@ -1,7 +1,7 @@
 import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import PillarCards from "@/components/PillarCards";
+// import PillarCards from "@/components/PillarCards";
 import WhyMalaysiaForces from "@/components/WhyMalaysiaForces";
 import TwoDoorAttendance from "@/components/TwoDoorAttendance";
 import CtaTwinBands from "@/components/CtaTwinBands";
@@ -66,7 +66,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* S3 · Why a dedicated platform */}
+        {/* S3 · Why a dedicated platform — Hidden per request
         <section className="section section-wash">
           <div className="container">
             <h2>Infrastructure is now the constraint, not the ambition</h2>
@@ -78,6 +78,7 @@ export default function AboutPage() {
             </p>
           </div>
         </section>
+        */}
 
         {/* S4 · The market case — 4 Forces Converging */}
         <WhyMalaysiaForces />
@@ -127,7 +128,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* S6 · Four Pillars Expanded */}
+        {/* S6 · Four Pillars Expanded — Hidden per request
         <section className="section section-light">
           <div className="container">
             <h2>Programme architecture</h2>
@@ -136,11 +137,13 @@ export default function AboutPage() {
             <PillarCards />
           </div>
         </section>
+        */}
 
-        {/* S7 & S8 · Questions & Formats */}
-        <section className="section section-wash">
+        {/* S7 & S8 · Formats (S7 "The questions the summit answers" hidden per request) */}
+        <section className="section section-light">
           <div className="container">
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "36px" }}>
+            <div>
+              {/* Hidden per request:
               <div>
                 <h2>The questions the summit answers</h2>
                 <ul style={{ paddingLeft: "18px", fontSize: "14px", color: "var(--ink)", lineHeight: 1.7 }}>
@@ -151,6 +154,7 @@ export default function AboutPage() {
                   <li>How can operators and developers access high-voltage utility allocations reliably?</li>
                 </ul>
               </div>
+              */}
               <div>
                 <h2>Programme formats</h2>
                 <ul style={{ paddingLeft: "18px", fontSize: "14px", color: "var(--ink)", lineHeight: 1.7 }}>
@@ -165,7 +169,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* S9 · Who is in the room */}
+        {/* S9 · Who is in the room — Hidden per request
         <section className="section section-light">
           <div className="container">
             <h2>Who is in the room</h2>
@@ -180,6 +184,7 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+        */}
 
         {/* S10 · Attendance Options */}
         <section className="section section-wash">
@@ -190,7 +195,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* S11 · What the summit is for */}
+        {/* S11 · What the summit is for — Hidden per request
         <section className="section section-light">
           <div className="container">
             <h2>What the summit delivers for Malaysia</h2>
@@ -227,9 +232,10 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+        */}
 
         {/* S12 · About Trescon */}
-        <section className="section section-wash">
+        <section className="section section-light">
           <div className="container">
             <h2>About Trescon</h2>
             <p style={{ maxWidth: "76ch", marginBottom: "28px" }}>
