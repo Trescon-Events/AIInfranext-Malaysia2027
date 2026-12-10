@@ -1540,14 +1540,27 @@ code {
    GLOBAL FORM DARK THEME SYSTEM (Native & FormCard Components)
    ========================================================================== */
 .form-card {
-  background: #0B111E;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0D1526 0%, #090F1C 100%);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: var(--radius-xl);
   padding: 40px;
-  box-shadow: 0 20px 48px -15px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 24px 54px -16px rgba(0, 0, 0, 0.72);
   color: #F8FAFC;
   max-width: 860px;
   margin: 0 auto;
+}
+
+.form-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #0045C8 25%, #00B4C5 55%, #2EE8D1 80%, transparent 100%);
+  pointer-events: none;
 }
 
 .form-card h1,
@@ -1562,7 +1575,9 @@ code {
 }
 
 .form-group {
-  margin-bottom: 22px;
+  margin-bottom: 20px;
+  width: 100%;
+  min-width: 0;
 }
 
 .form-label {
@@ -1570,7 +1585,7 @@ code {
   font-size: 13px;
   font-weight: 600;
   color: #E2E8F0;
-  margin-bottom: 7px;
+  margin-bottom: 8px;
   letter-spacing: 0.02em;
 }
 
@@ -1578,23 +1593,45 @@ code {
 .form-input,
 .form-select,
 .form-textarea {
+  display: block;
   width: 100%;
   min-height: 48px;
   padding: 12px 16px;
-  background: #161F30;
-  border: 1px solid #1E293B;
-  border-radius: 0.5rem;
+  background-color: #161F30;
+  border: 1px solid #26334D;
+  border-radius: 10px;
   color: #FFFFFF;
   font-family: inherit;
   font-size: 14.5px;
-  transition: var(--transition);
+  line-height: 1.5;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
   box-sizing: border-box;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+.form-control:hover,
+.form-input:hover,
+.form-select:hover,
+.form-textarea:hover {
+  border-color: rgba(0, 180, 197, 0.45);
 }
 
 textarea.form-control,
 .form-textarea {
-  min-height: 110px;
+  min-height: 120px;
   resize: vertical;
+}
+
+select.form-control,
+.form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232EE8D1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  cursor: pointer;
 }
 
 .form-control::placeholder,
@@ -1608,9 +1645,17 @@ textarea.form-control,
 .form-select:focus,
 .form-textarea:focus {
   outline: none;
-  background: #1A2438;
+  background-color: #1A253A;
   border-color: #00B4C5;
-  box-shadow: 0 0 0 2px rgba(0, 180, 197, 0.25);
+  box-shadow: 0 0 0 3px rgba(0, 180, 197, 0.22);
+}
+
+.form-control:-webkit-autofill,
+.form-control:-webkit-autofill:hover,
+.form-control:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #161F30 inset !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  caret-color: #FFFFFF;
 }
 
 select.form-control option,
@@ -1622,6 +1667,10 @@ select.form-control option,
 @media (max-width: 640px) {
   .form-card {
     padding: 28px 20px;
+  }
+  .form-card form > div[style*="grid-template-columns"] {
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
   }
 }
 
