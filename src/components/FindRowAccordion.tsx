@@ -127,12 +127,7 @@ export default function FindRowAccordion() {
                   <span className="mm-stage-pill">Track {current.id}</span>
                   <span className="mm-stage-track-label">Solution Provider Category</span>
                 </div>
-                <h3 className="mm-stage-title">{current.category}</h3>
-
-                <div className="mm-mandate-block">
-                  <span className="mm-mandate-label">Commercial Value &amp; Positioning</span>
-                  <p className="mm-stage-description">{current.mandate}</p>
-                </div>
+                <h3 className="mm-stage-title" style={{ marginBottom: "24px" }}>{current.category}</h3>
 
                 <div className="mm-personas-heading">Target Buyer Personas &amp; Committees</div>
                 <div className="mm-persona-grid">
@@ -150,7 +145,7 @@ export default function FindRowAccordion() {
                   <strong>Vetted Access:</strong> All delegate buyers hold active deployment budgets.
                 </div>
                 <Link href="/sponsor-enquiry/" className="mm-cta-link">
-                  Request Track Prospectus →
+                  Enquire Now →
                 </Link>
               </div>
             </div>
