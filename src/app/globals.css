@@ -3858,3 +3858,420 @@ form[class*="hs-form-"] {
     gap: 10px;
   }
 }
+
+/* ==========================================================================
+   ABOUT S4 · WHY MALAYSIA, WHY NOW (4 FORCES CONVERGING — VERSION 2)
+   ========================================================================== */
+.wmwn-section {
+  position: relative;
+  background-color: #01040D;
+  color: #F8FAFC;
+  padding: 64px 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wmwn-ambient-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+}
+
+.wmwn-executive-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: radial-gradient(120% 120% at 50% 0%, rgba(10, 26, 68, 0.55) 0%, rgba(2, 6, 18, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px;
+  padding: 46px 50px;
+  backdrop-filter: blur(36px) saturate(180%);
+  box-shadow:
+    0 40px 100px -20px rgba(0, 0, 0, 0.9),
+    0 0 0 1px rgba(255, 255, 255, 0.05),
+    inset 0 1px 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.wmwn-headline-group {
+  margin-bottom: 36px;
+}
+
+.wmwn-title-primary {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  background: linear-gradient(180deg, #FFFFFF 20%, #CBD5E1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0 0 8px;
+}
+
+.wmwn-title-sub {
+  font-size: 15px;
+  color: #94A3B8;
+  max-width: none;
+  margin: 0;
+}
+
+.wmwn-grid-quadrants {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.wmwn-glass-card {
+  position: relative;
+  background: rgba(6, 18, 46, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 16px;
+  align-items: center;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+  overflow: hidden;
+}
+
+.wmwn-glass-card:hover {
+  border-color: rgba(46, 232, 209, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 35px -10px rgba(0, 0, 0, 0.7), 0 0 25px -5px rgba(0, 210, 238, 0.2);
+}
+
+.wmwn-card-content {
+  min-width: 0;
+}
+
+.wmwn-card-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.wmwn-index-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: #2EE8D1;
+  background: rgba(46, 232, 209, 0.1);
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid rgba(46, 232, 209, 0.25);
+}
+
+.wmwn-pillar-category {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #FFFFFF;
+  text-transform: uppercase;
+}
+
+.wmwn-pillar-tagline {
+  font-size: 12px;
+  color: #64748B;
+  margin-bottom: 14px;
+}
+
+.wmwn-metric-rollup {
+  font-family: var(--mono);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.wmwn-metric-rollup .wmwn-unit {
+  font-size: 18px;
+  color: #2EE8D1;
+  font-weight: 700;
+}
+
+.wmwn-metric-sublabel {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94A3B8;
+  margin-bottom: 14px;
+}
+
+.wmwn-bullet-stack {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wmwn-bullet-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #94A3B8;
+}
+
+.wmwn-bullet-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #2EE8D1;
+  box-shadow: 0 0 6px #2EE8D1;
+  flex-shrink: 0;
+  margin-top: 6px;
+}
+
+.wmwn-bullet-text strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.wmwn-card-art-box {
+  width: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* ART 01: Gyro Shield */
+.wmwn-shield-stage {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wmwn-gyro-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 210, 238, 0.35);
+}
+
+.wmwn-gyro-1 {
+  width: 96px;
+  height: 96px;
+  border-top-color: #2EE8D1;
+  animation: wmwnGyroSpin1 7s linear infinite;
+}
+
+.wmwn-gyro-2 {
+  width: 76px;
+  height: 76px;
+  border-left-color: #0047FF;
+  animation: wmwnGyroSpin2 5s linear infinite reverse;
+}
+
+@keyframes wmwnGyroSpin1 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes wmwnGyroSpin2 { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.wmwn-shield-icon {
+  width: 40px;
+  height: 40px;
+  fill: none;
+  stroke: #FFFFFF;
+  stroke-width: 1.8;
+  filter: drop-shadow(0 0 10px #2EE8D1);
+}
+
+/* ART 02: Surge Area Chart */
+.wmwn-surge-stage {
+  width: 130px;
+  height: 90px;
+}
+
+.wmwn-surge-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.wmwn-surge-stroke {
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+  animation: wmwnDrawSurge 2.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes wmwnDrawSurge { to { stroke-dashoffset: 0; } }
+
+.wmwn-surge-dot {
+  animation: wmwnBeaconSurge 2s infinite ease-in-out;
+}
+
+@keyframes wmwnBeaconSurge {
+  0%, 100% { r: 4; filter: drop-shadow(0 0 4px #FFF); }
+  50% { r: 6; filter: drop-shadow(0 0 10px #2EE8D1); }
+}
+
+/* ART 03: Plasma Power Meter */
+.wmwn-plasma-stage {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wmwn-plasma-labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--mono);
+  font-size: 10px;
+}
+
+.wmwn-plasma-labels .wmwn-live-tag {
+  color: #2EE8D1;
+  font-weight: 700;
+}
+
+.wmwn-plasma-labels .wmwn-pipe-tag {
+  color: #64748B;
+}
+
+.wmwn-plasma-tube {
+  width: 100%;
+  height: 14px;
+  background: #040A1A;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+}
+
+.wmwn-plasma-active {
+  width: 18.8%;
+  background: linear-gradient(90deg, #0047FF, #2EE8D1);
+  border-radius: 100px 0 0 100px;
+  position: relative;
+  box-shadow: 0 0 14px #00D2EE;
+}
+
+.wmwn-plasma-active::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+  animation: wmwnPlasmaStream 2s infinite linear;
+}
+
+@keyframes wmwnPlasmaStream {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.wmwn-plasma-unlit {
+  width: 81.2%;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(8, 20, 48, 0.6),
+    rgba(8, 20, 48, 0.6) 4px,
+    rgba(14, 34, 78, 0.6) 4px,
+    rgba(14, 34, 78, 0.6) 8px
+  );
+}
+
+.wmwn-plasma-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  color: #64748B;
+  font-family: var(--mono);
+}
+
+/* ART 04: Semiconductor Chip */
+.wmwn-chip-stage {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wmwn-chip-svg {
+  width: 100px;
+  height: 100px;
+}
+
+.wmwn-chip-pulse {
+  animation: wmwnChipBreathing 2.5s infinite ease-in-out alternate;
+  transform-origin: 50px 50px;
+}
+
+@keyframes wmwnChipBreathing {
+  0% { transform: scale(0.96); opacity: 0.5; }
+  100% { transform: scale(1.08); opacity: 1; filter: drop-shadow(0 0 8px #00D2EE); }
+}
+
+.wmwn-pin-pulse {
+  animation: wmwnPinGlow 2s infinite alternate;
+}
+
+@keyframes wmwnPinGlow {
+  from { stroke: #2EE8D1; opacity: 0.6; }
+  to { stroke: #00F0FF; opacity: 1; }
+}
+
+/* Footer Banner */
+.wmwn-footer-banner {
+  margin-top: 30px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 13.5px;
+  color: #94A3B8;
+}
+
+.wmwn-footer-takeaway strong {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.wmwn-footer-takeaway span {
+  color: #2EE8D1;
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .wmwn-executive-frame {
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+  .wmwn-grid-quadrants {
+    grid-template-columns: 1fr;
+  }
+  .wmwn-title-primary {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 540px) {
+  .wmwn-glass-card {
+    grid-template-columns: 1fr;
+    padding: 22px 20px;
+  }
+  .wmwn-card-art-box {
+    width: 100%;
+    padding-top: 8px;
+  }
+}

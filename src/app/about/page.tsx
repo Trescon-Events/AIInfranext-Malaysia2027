@@ -2,6 +2,7 @@ import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PillarCards from "@/components/PillarCards";
+import WhyMalaysiaForces from "@/components/WhyMalaysiaForces";
 import TwoDoorAttendance from "@/components/TwoDoorAttendance";
 import CtaTwinBands from "@/components/CtaTwinBands";
 import { getAssetPath } from "@/lib/assets";
@@ -78,51 +79,8 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* S4 · The market case — four sub-sections */}
-        <section className="section section-light">
-          <div className="container">
-            <h2>Why Malaysia, why now</h2>
-            <p style={{ marginBottom: "32px" }}>
-              Four forces are converging simultaneously: institutionalised national AI policy, hyperscale digital infrastructure approvals, severe power and cooling requirements, and a deep industrial and semiconductor demand base.
-            </p>
-
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "24px", marginBottom: "36px" }}>
-              <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Policy is moving from ambition to execution</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
-                  With the establishment of AI Malaysia Berhad as the national lead agency and the publication of the National AI Action Plan 2026–2030, Malaysia&apos;s policy framework has shifted toward concrete implementation. Supported by the National Cloud Computing Policy (NCCP) and the Cyber Security Act 2024, governance is being translated into clear operational and procurement rules.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Capital and capacity are moving into construction</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
-                  According to MIDA, Malaysia approved approximately RM184.7 billion (US$91.8B equivalent) in data-centre-related investments from 2021 through 1H 2026. In the first half of 2026 alone, data-centre and cloud-computing projects accounted for US$22.8 billion equivalent — representing close to 44% of all approved investments across all sectors.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Power and cooling have become strategic priorities</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
-                  At year-end 2025, Tenaga Nasional Berhad (TNB) recorded approximately 850MW of actual connected data centre load utilisation, with 35 projects representing roughly 4.5GW of total maximum demand in the connected pipeline. Securing high-density power supply, expanding renewable energy access, and deploying liquid cooling have become boardroom-level decisions.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--wash)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "10px" }}>Industrial and semiconductor depth creates real demand</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--ink)", margin: 0 }}>
-                  Malaysia&apos;s deep semiconductor, packaging and electronics manufacturing base provides an immediate pool of compute-intensive, real-world AI workloads. Under the National Semiconductor Strategy and smart-factory initiatives targeting 3,000 smart facilities by 2030, production-scale AI is an industrial imperative rather than a theoretical exercise.
-                </p>
-              </div>
-            </div>
-
-            <div style={{ background: "var(--light)", borderLeft: "4px solid var(--cobalt)", padding: "20px 24px", borderRadius: "0 6px 6px 0" }}>
-              <p style={{ fontSize: "16px", fontWeight: 600, color: "var(--navy)", margin: 0 }}>
-                Malaysia has established the pipeline. The focus must now turn to deployment economics, workload execution and commercial value creation.
-              </p>
-            </div>
-          </div>
-        </section>
+        {/* S4 · The market case — 4 Forces Converging */}
+        <WhyMalaysiaForces />
 
         {/* S5 · What this is not */}
         <section className="section section-wash">
