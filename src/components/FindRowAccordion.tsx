@@ -2,77 +2,160 @@
 
 import React, { useState } from "react";
 
+interface Track {
+  id: string;
+  category: string;
+  buyers: string[];
+  mandate: string;
+}
+
+const tracks: Track[] = [
+  {
+    id: "01",
+    category: "AI compute and AI cloud",
+    buyers: ["Heads of AI", "Platform engineering", "CTOs", "Enterprise architects", "Data centre operators"],
+    mandate:
+      "Connect directly with engineering leaders transitioning internal models from training experiments to production inference clusters, benchmarking on-premise GPU builds against sovereign cloud instances.",
+  },
+  {
+    id: "02",
+    category: "Hyperscale and cloud",
+    buyers: ["CIOs", "CTOs", "Heads of cloud", "Regulated-sector technology leaders", "Government agencies"],
+    mandate:
+      "Present your domestic Malaysian region, hybrid-cloud management tooling, and enterprise governance frameworks to Tier 1 financial, telecommunication and public sector workload owners.",
+  },
+  {
+    id: "03",
+    category: "Data centres",
+    buyers: ["Hyperscalers", "AI cloud providers", "Enterprise infrastructure heads", "Infrastructure capital"],
+    mandate:
+      "Market available multi-megawatt campus capacity, high-density shell availability, and liquid-cooling-ready data halls to tenants seeking immediate operational timelines.",
+  },
+  {
+    id: "04",
+    category: "Networking and connectivity",
+    buyers: ["Heads of infrastructure", "Telecom leaders", "Subsea network developers", "Interconnect teams"],
+    mandate:
+      "Position high-bandwidth optical backhauls, subsea landing routing, and ultra-low latency data centre interconnect fabrics required for distributed AI clustering.",
+  },
+  {
+    id: "05",
+    category: "Cybersecurity",
+    buyers: ["CISOs", "Heads of risk/GRC", "Security architects", "Disaster recovery and compliance leaders"],
+    mandate:
+      "Address mandatory compliance with the Cyber Security Act 2024, model weight protection, zero-trust infrastructure access, and real-time inference telemetry security.",
+  },
+  {
+    id: "06",
+    category: "Private cloud and HCI",
+    buyers: ["Regulated-sector technology leaders", "Financial architects", "Sovereign cloud decision-makers"],
+    mandate:
+      "Showcase sovereign on-premise compute appliances, hyperconverged infrastructure, and strict data residency solutions for banking and government clients under PDPA.",
+  },
+  {
+    id: "07",
+    category: "Power and cooling",
+    buyers: ["Data centre developers", "Grid engineers", "Energy transition planners", "Infrastructure investors"],
+    mandate:
+      "Provide liquid-to-chip, direct-to-chip, immersion thermal solutions, and behind-the-meter green power architectures solving tropical high-density heat rejection.",
+  },
+  {
+    id: "08",
+    category: "Systems integration",
+    buyers: ["CEOs", "CIOs", "Chief digital officers", "Enterprise transformation programme directors"],
+    mandate:
+      "Position your enterprise integration advisory, workload orchestration, and legacy modernisation expertise directly in front of buyers managing complex AI transitions.",
+  },
+  {
+    id: "09",
+    category: "Capital and finance",
+    buyers: ["Campus developers", "Utility providers", "State investment agencies", "Sovereign wealth funds"],
+    mandate:
+      "Engage institutional capital allocators, project finance teams, and infrastructure developers structuring multi-phase hyperscale campus deployments and energy transition assets.",
+  },
+];
+
 export default function FindRowAccordion() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const current = tracks[activeIndex];
 
-  const rows = [
-    {
-      cat: "AI compute and AI cloud",
-      target: "Heads of AI, platform engineering, CTOs, enterprise architects, data centre operators",
-      desc: "Connect directly with engineering leaders transitioning internal models from training experiments to production inference clusters, benchmarking on-premise GPU builds against sovereign cloud instances.",
-    },
-    {
-      cat: "Hyperscale and cloud",
-      target: "CIOs, CTOs, heads of cloud, regulated-sector technology leaders, government agencies",
-      desc: "Present your domestic Malaysian region, hybrid-cloud management tooling, and enterprise governance frameworks to Tier 1 financial, telecommunication and public sector workload owners.",
-    },
-    {
-      cat: "Data centres",
-      target: "Hyperscalers, AI cloud providers, enterprise infrastructure heads, infrastructure capital",
-      desc: "Market available multi-megawatt campus capacity, high-density shell availability, and liquid-cooling-ready data halls to tenants seeking immediate operational timelines.",
-    },
-    {
-      cat: "Networking and connectivity",
-      target: "Heads of infrastructure, telecom leaders, subsea network developers, interconnect teams",
-      desc: "Position high-bandwidth optical backhauls, subsea landing routing, and ultra-low latency data centre interconnect fabrics required for distributed AI clustering.",
-    },
-    {
-      cat: "Cybersecurity",
-      target: "CISOs, heads of risk/GRC, security architects, disaster recovery and compliance leaders",
-      desc: "Address mandatory compliance with the Cyber Security Act 2024, model weight protection, zero-trust infrastructure access, and real-time inference telemetry security.",
-    },
-    {
-      cat: "Private cloud and HCI",
-      target: "Regulated-sector technology leaders, financial architects, sovereign cloud decision-makers",
-      desc: "Showcase sovereign on-premise compute appliances, hyperconverged infrastructure, and strict data residency solutions for banking and government clients under PDPA.",
-    },
-    {
-      cat: "Power and cooling",
-      target: "Data centre developers, grid engineers, energy transition planners, infrastructure investors",
-      desc: "Provide liquid-to-chip, direct-to-chip, immersion thermal solutions, and behind-the-meter green power architectures solving tropical high-density heat rejection.",
-    },
-    {
-      cat: "Systems integration",
-      target: "CEOs, CIOs, chief digital officers, enterprise transformation programme directors",
-      desc: "Position your enterprise integration advisory, workload orchestration, and legacy modernisation expertise directly in front of buyers managing complex AI transitions.",
-    },
-    {
-      cat: "Capital and finance",
-      target: "Campus developers, utility providers, state investment agencies, sovereign wealth funds",
-      desc: "Structure project financing, green debt facilities, and joint-venture equity structures with the operators developing multi-gigawatt pipeline facilities across Malaysia.",
-    },
-  ];
-
-  const toggle = (idx: number) => {
-    setOpenIndex(openIndex === idx ? null : idx);
+  const handleMouseEnter = (idx: number) => {
+    if (typeof window !== "undefined" && window.innerWidth > 920 && activeIndex !== idx) {
+      setActiveIndex(idx);
+    }
   };
 
   return (
-    <div className="find-row-list">
-      {rows.map((r, idx) => {
-        const isOpen = openIndex === idx;
-        return (
-          <div key={idx} className={`find-row-item ${isOpen ? "open" : ""}`}>
-            <button className="find-row-btn" type="button" onClick={() => toggle(idx)}>
-              <span>{r.cat}</span>
-              <span className="find-row-target">{r.target}</span>
-            </button>
-            <div className="find-row-content">
-              <div className="find-row-content-inner">{r.desc}</div>
+    <section className="mm-section-outer">
+      <div className="container">
+        <div className="mm-matchmaker-section">
+          <div className="mm-section-header">
+            <span className="mm-kicker">Commercial Alignment</span>
+            <h2 className="mm-section-title">Map your solution to active buyers</h2>
+            <p className="mm-section-subtitle">
+              Select your technology category to view the exact procurement committees and decision-makers you will engage on the floor.
+            </p>
+          </div>
+
+          <div className="mm-console-grid">
+            {/* Left: 9 Solution Provider Categories */}
+            <div className="mm-provider-list" role="tablist" aria-label="Solution provider categories">
+              {tracks.map((track, idx) => {
+                const isActive = idx === activeIndex;
+                return (
+                  <button
+                    key={track.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    className={`mm-provider-tab ${isActive ? "active" : ""}`}
+                    onClick={() => setActiveIndex(idx)}
+                    onMouseEnter={() => handleMouseEnter(idx)}
+                  >
+                    <span>{track.category}</span>
+                    <span className="mm-tab-arrow" aria-hidden="true">→</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Right: Interactive Buyer Spotlight */}
+            <div className="mm-buyer-stage" role="tabpanel">
+              <div key={current.id} className="mm-stage-content">
+                <div className="mm-stage-badge-row">
+                  <span className="mm-stage-pill">Track {current.id}</span>
+                  <span className="mm-stage-track-label">Solution Provider Category</span>
+                </div>
+                <h3 className="mm-stage-title">{current.category}</h3>
+
+                <div className="mm-mandate-block">
+                  <span className="mm-mandate-label">Commercial Value &amp; Positioning</span>
+                  <p className="mm-stage-description">{current.mandate}</p>
+                </div>
+
+                <div className="mm-personas-heading">Target Buyer Personas &amp; Committees</div>
+                <div className="mm-persona-grid">
+                  {current.buyers.map((buyer) => (
+                    <div key={buyer} className="mm-persona-chip">
+                      <span className="mm-persona-dot" aria-hidden="true"></span>
+                      <span>{buyer}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="mm-stage-footer">
+                <div className="mm-mandate-note">
+                  <strong>Vetted Access:</strong> All delegate buyers hold active deployment budgets.
+                </div>
+                <a href="#prospectus-form" className="mm-cta-link">
+                  Request Track Prospectus →
+                </a>
+              </div>
             </div>
           </div>
-        );
-      })}
-    </div>
+        </div>
+      </div>
+    </section>
   );
 }

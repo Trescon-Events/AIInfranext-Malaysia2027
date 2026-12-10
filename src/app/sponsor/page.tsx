@@ -70,14 +70,7 @@ export default function SponsorPage() {
           </div>
         </section>
 
-        <section className="section section-light">
-          <div className="container">
-            <h2>Find your row</h2>
-            <p>Identify your category to see the exact buyer personas and procurement committees you will engage at the summit.</p>
-
-            <FindRowAccordion />
-          </div>
-        </section>
+        <FindRowAccordion />
 
         {/* Seven ways to participate — Hidden per request
         <section className="section section-wash">
