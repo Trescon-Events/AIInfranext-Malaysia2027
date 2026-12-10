@@ -82,23 +82,13 @@ export default function ApplyPage() {
                 AI InfraNext Malaysia 2027 brings together C-suite executives, infrastructure architects, utility planners, and institutional investors driving Malaysia&apos;s AI buildout. Examine real-world deployment economics, learn from engineering leaders, and build partnerships across the full compute and energy stack.
               </p>
 
-              <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap", marginBottom: "28px" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
                 <a href="#delegate-application" className="btn btn-primary">
                   Apply for Delegate Pass →
                 </a>
                 <Link href="/business-pass/" className="btn btn-outline-white">
                   Buy Business Pass (USD 499) →
                 </Link>
-              </div>
-
-              <div style={{ background: "rgba(0,180,197,0.1)", borderLeft: "4px solid var(--cyan)", padding: "16px 20px", borderRadius: "0 6px 6px 0" }}>
-                <div style={{ fontFamily: "var(--mono)", fontSize: "12px", fontWeight: 700, color: "var(--aqua)", textTransform: "uppercase", marginBottom: "4px" }}>
-                  Built for High-Level Collaboration, Not Crowds
-                </div>
-                <p style={{ fontSize: "14px", color: "#FFFFFF", margin: 0, lineHeight: 1.55, maxWidth: "none" }}>
-                  <strong>Delegate Pass (Complimentary by Invitation):</strong> Reserved for enterprise and government leaders with active deployment, cloud, or infrastructure budgets.<br />
-                  <strong>Business Pass (USD 499):</strong> Controlled access for solution providers, consultancies, and technology vendors looking to engage key buyers. (<Link href="/business-pass/" style={{ color: "var(--aqua)", textDecoration: "underline" }}>Buy a Business Pass here →</Link>)
-                </p>
               </div>
             </div>
           </div>
