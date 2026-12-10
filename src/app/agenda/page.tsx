@@ -40,10 +40,6 @@ export default function AgendaPage() {
             <p style={{ marginBottom: "32px" }}>Every session on the agenda maps directly to one of four infrastructure decisions:</p>
 
             <PillarCards />
-
-            <p style={{ fontFamily: "var(--mono)", fontSize: "13px", color: "var(--grey)", marginTop: "16px" }}>
-              Capital, policy, sustainability, infrastructure economics and talent run across all four.
-            </p>
           </div>
         </section>
 

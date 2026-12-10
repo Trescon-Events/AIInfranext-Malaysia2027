@@ -9,52 +9,79 @@ export default function VirtualStageExperience() {
   const pillars = [
     {
       number: "01",
-      title: "Enterprise AI demand, compute and AI factories",
-      summary: "Accelerated compute fabrics, workload profiling, and model deployment architectures for Malaysian enterprise production.",
+      label: "PILLAR 1",
+      title: "Enterprise AI Demand, Accelerated Compute & AI Factories",
+      summary:
+        "Enterprise workloads and accelerated computing capacity required to train, fine-tune and run production AI.",
       coverage: [
-        "Enterprise AI workload profiling and capacity forecasting",
-        "GPU clusters, accelerated compute fabrics and interconnect topologies",
-        "AI factory architecture: training vs fine-tuning vs low-latency inference",
-        "Compute procurement economics: cloud, co-location and on-premise trade-offs",
-        "Hybrid deployment models for mission-critical enterprise systems",
+        "Enterprise AI workloads",
+        "GPUs and accelerators",
+        "AI servers and high-performance computing (HPC)",
+        "Training and inference",
+        "AI factories",
+        "GPU-as-a-Service (GPUaaS) and specialist AI cloud",
+        "High-performance interconnects",
+        "Compute utilisation and economics",
       ],
     },
     {
       number: "02",
-      title: "AI-ready data centres, power and thermal infrastructure",
-      summary: "High-density racks, liquid cooling, grid access, and utility engineering supporting gigawatt-scale campus builds.",
+      label: "PILLAR 2",
+      title: "AI-Ready Data Centres, Power & Cooling Infrastructure",
+      summary:
+        "The physical facilities, power systems and cooling infrastructure required for high-density AI workloads and resilient digital services.",
       coverage: [
-        "High-density rack deployments from 40kW to 100kW+ per rack",
-        "Direct-to-chip and immersion liquid cooling transition pathways",
-        "Grid interconnection, high-voltage sub-stations and TNB capacity planning",
-        "Renewable energy integration (Corporate Green Power Programme & TPA)",
-        "PUE and WUE efficiency compliance in tropical humid operating environments",
+        "Hyperscale and colocation facilities",
+        "High-density racks and power distribution",
+        "Grid access and renewables",
+        "Onsite generation and storage",
+        "Advanced cooling",
+        "Water management",
+        "Facility efficiency and resilience",
       ],
     },
     {
       number: "03",
-      title: "Trusted cloud, data, connectivity and sovereign capability",
-      summary: "National cloud policy, data residency, dark fibre, and cross-border governance securing regional AI corridors.",
+      label: "PILLAR 3",
+      title: "Trusted Cloud, Data Infrastructure, Connectivity & Sovereign AI",
+      summary:
+        "Trusted cloud, data and connectivity architectures for sensitive, regulated and enterprise AI workloads.",
       coverage: [
-        "National Cloud Computing Policy (NCCP) implementation and compliance",
-        "Data residency, sovereignty and cross-border transfer rules under PDPA",
-        "Subsea cable landings, regional backhaul and terrestrial dark fibre",
-        "Sovereign AI models and Malaysian linguistic/cultural dataset governance",
-        "Multi-cloud interconnectivity and low-latency financial exchange fabrics",
+        "Public, private, hybrid and multi-cloud",
+        "Malaysian cloud regions",
+        "Sovereign cloud and data residency",
+        "Storage and AI data platforms",
+        "Pipelines and integration",
+        "Fibre, subsea and interconnection",
+        "Edge AI",
+        "Workload portability and data governance",
       ],
     },
     {
       number: "04",
-      title: "Secure and production-scale enterprise AI",
-      summary: "Cyber Security Act 2024, model weight protection, zero trust, and reliability across mission-critical compute clusters.",
+      label: "PILLAR 4",
+      title: "AI Infrastructure Platforms, Operations, Security & Resilience",
+      summary:
+        "The platform, orchestration, operational and security capabilities required to deploy and run AI infrastructure reliably at scale.",
       coverage: [
-        "Cyber Security Act 2024 compliance across Critical National Information Infrastructure",
-        "Securing AI model weights, training pipelines and fine-tuned enterprise checkpoints",
-        "Adversarial testing, data poisoning defense and prompt injection mitigation",
-        "Infrastructure identity, zero trust access for accelerated clusters and APIs",
-        "Operational resilience, failover engineering and high-availability architecture",
+        "Platform engineering, orchestration and containerisation",
+        "Kubernetes and GPU scheduling",
+        "Model serving",
+        "MLOps/LLMOps",
+        "Observability and performance",
+        "Workload security",
+        "Availability, incident response and recovery",
       ],
     },
+  ];
+
+  const crossCuttingThemes = [
+    { num: "1", title: "Government, Policy & Regulatory Governance" },
+    { num: "2", title: "Capital, Project Finance & Infrastructure Economics" },
+    { num: "3", title: "Trust, Security & Resilience by Design" },
+    { num: "4", title: "Sustainability & Resource Efficiency" },
+    { num: "5", title: "People, Skills & Operating Models" },
+    { num: "6", title: "Local Industry Development & Value Capture" },
   ];
 
   const currentPillar = pillars[activeIdx];
@@ -160,7 +187,7 @@ export default function VirtualStageExperience() {
             alignItems: "start",
           }}
         >
-          {/* Stage Pillar Selectors (Left Column) - Changes strictly on hover, not clickable */}
+          {/* Stage Pillar Selectors (Left Column) - Changes on hover, not clickable */}
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {pillars.map((pillar, idx) => {
               const isCurrent = activeIdx === idx;
@@ -203,13 +230,13 @@ export default function VirtualStageExperience() {
                     <span
                       style={{
                         fontFamily: "var(--mono)",
-                        fontSize: "18px",
+                        fontSize: "13px",
                         fontWeight: 800,
                         color: isCurrent ? "var(--aqua)" : "var(--cyan)",
-                        letterSpacing: "0.05em",
+                        letterSpacing: "0.08em",
                       }}
                     >
-                      {pillar.number}
+                      {pillar.label}
                     </span>
                     <span style={{ opacity: isCurrent ? 1 : 0.6 }}>{renderPillarIcon(pillar.number)}</span>
                   </div>
@@ -260,17 +287,31 @@ export default function VirtualStageExperience() {
 
             <div>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "18px" }}>
-                <span
-                  style={{
-                    fontFamily: "var(--mono)",
-                    fontSize: "44px",
-                    fontWeight: 900,
-                    color: "var(--aqua)",
-                    letterSpacing: "-0.02em",
-                  }}
-                >
-                  {currentPillar.number}
-                </span>
+                <div style={{ display: "flex", alignItems: "baseline", gap: "12px" }}>
+                  <span
+                    style={{
+                      fontFamily: "var(--mono)",
+                      fontSize: "44px",
+                      fontWeight: 900,
+                      color: "var(--aqua)",
+                      letterSpacing: "-0.02em",
+                      lineHeight: 1,
+                    }}
+                  >
+                    {currentPillar.number}
+                  </span>
+                  <span
+                    style={{
+                      fontFamily: "var(--mono)",
+                      fontSize: "12px",
+                      fontWeight: 700,
+                      letterSpacing: "0.1em",
+                      color: "var(--cyan)",
+                    }}
+                  >
+                    {currentPillar.label}
+                  </span>
+                </div>
                 <div
                   style={{
                     width: "44px",
@@ -295,12 +336,12 @@ export default function VirtualStageExperience() {
                 {currentPillar.summary}
               </p>
 
-              {/* 5 Coverage Bullets in Architectural Grid */}
+              {/* Key Areas Grid */}
               <div style={{ paddingTop: "24px", borderTop: "1px solid rgba(255, 255, 255, 0.1)" }}>
                 <div style={{ fontFamily: "var(--mono)", fontSize: "11px", fontWeight: 700, color: "var(--aqua)", textTransform: "uppercase", letterSpacing: "0.1em", marginBottom: "14px" }}>
-                  Coverage &amp; Decisions
+                  Key Areas
                 </div>
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "12px" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "10px" }}>
                   {currentPillar.coverage.map((item, cIdx) => (
                     <div
                       key={cIdx}
@@ -308,7 +349,7 @@ export default function VirtualStageExperience() {
                         display: "flex",
                         alignItems: "flex-start",
                         gap: "10px",
-                        padding: "12px 14px",
+                        padding: "11px 14px",
                         borderRadius: "8px",
                         backgroundColor: "rgba(255, 255, 255, 0.04)",
                         border: "1px solid rgba(255, 255, 255, 0.08)",
@@ -325,19 +366,33 @@ export default function VirtualStageExperience() {
                           boxShadow: "0 0 6px var(--aqua)",
                         }}
                       ></span>
-                      <span style={{ fontSize: "13px", color: "#E2E8F0", lineHeight: 1.5 }}>
+                      <span style={{ fontSize: "13px", color: "#E2E8F0", lineHeight: 1.45 }}>
                         {item}
                       </span>
                     </div>
                   ))}
                 </div>
               </div>
-
-              {/* Cross-Cutting Themes Note */}
-              <div style={{ marginTop: "24px", paddingTop: "16px", borderTop: "1px solid rgba(255, 255, 255, 0.1)", fontSize: "12.5px", color: "#94A3B8", fontFamily: "var(--mono)" }}>
-                Capital, policy, sustainability, infrastructure economics and talent run across all four.
-              </div>
             </div>
+          </div>
+        </div>
+
+        {/* Cross-Cutting Themes Band */}
+        <div className="cross-cutting-band">
+          <div className="cross-cutting-top-accent" aria-hidden="true"></div>
+          <div className="cross-cutting-header">
+            <span className="cross-cutting-kicker">CROSS-CUTTING THEMES</span>
+            <span className="cross-cutting-divider" aria-hidden="true">|</span>
+            <h3 className="cross-cutting-title">What connects all four pillars</h3>
+          </div>
+
+          <div className="cross-cutting-grid">
+            {crossCuttingThemes.map((theme) => (
+              <div key={theme.num} className="cross-cutting-item">
+                <span className="cross-cutting-num">{theme.num}.</span>
+                <span className="cross-cutting-text">{theme.title}</span>
+              </div>
+            ))}
           </div>
         </div>
       </div>

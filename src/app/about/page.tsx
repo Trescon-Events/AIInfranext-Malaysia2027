@@ -176,9 +176,6 @@ export default function AboutPage() {
             <p style={{ marginBottom: "28px" }}>Four decisions spanning the entire infrastructure stack, running across two intensive days.</p>
 
             <PillarCards />
-            <p style={{ fontFamily: "var(--mono)", fontSize: "13px", color: "var(--grey)", marginTop: "16px" }}>
-              Capital, policy, sustainability, infrastructure economics and talent run across all four.
-            </p>
           </div>
         </section>
 

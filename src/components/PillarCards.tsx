@@ -8,52 +8,71 @@ export default function PillarCards() {
   const pillars = [
     {
       num: "01",
-      title: "Enterprise AI demand, compute and AI factories",
-      subtitle: "Accelerated compute fabrics, workload profiling, and model deployment architectures",
+      title: "Enterprise AI Demand, Accelerated Compute & AI Factories",
+      subtitle: "Enterprise workloads and accelerated computing capacity required to train, fine-tune and run production AI.",
       coverage: [
-        "Enterprise AI workload profiling and capacity forecasting",
-        "GPU clusters, accelerated compute fabrics and interconnect topologies",
-        "AI factory architecture: training vs fine-tuning vs low-latency inference",
-        "Compute procurement economics: cloud, co-location and on-premise trade-offs",
-        "Hybrid deployment models for mission-critical enterprise systems",
+        "Enterprise AI workloads",
+        "GPUs and accelerators",
+        "AI servers and high-performance computing (HPC)",
+        "Training and inference",
+        "AI factories",
+        "GPU-as-a-Service (GPUaaS) and specialist AI cloud",
+        "High-performance interconnects",
+        "Compute utilisation and economics",
       ],
     },
     {
       num: "02",
-      title: "AI-ready data centres, power and thermal infrastructure",
-      subtitle: "High-density racks, liquid cooling, grid access, and utility engineering",
+      title: "AI-Ready Data Centres, Power & Cooling Infrastructure",
+      subtitle: "The physical facilities, power systems and cooling infrastructure required for high-density AI workloads and resilient digital services.",
       coverage: [
-        "High-density rack deployments from 40kW to 100kW+ per rack",
-        "Direct-to-chip and immersion liquid cooling transition pathways",
-        "Grid interconnection, high-voltage sub-stations and TNB capacity planning",
-        "Renewable energy integration (Corporate Green Power Programme & TPA)",
-        "PUE and WUE efficiency compliance in tropical humid operating environments",
+        "Hyperscale and colocation facilities",
+        "High-density racks and power distribution",
+        "Grid access and renewables",
+        "Onsite generation and storage",
+        "Advanced cooling",
+        "Water management",
+        "Facility efficiency and resilience",
       ],
     },
     {
       num: "03",
-      title: "Trusted cloud, data, connectivity and sovereign capability",
-      subtitle: "National cloud policy, data residency, dark fibre, and cross-border governance",
+      title: "Trusted Cloud, Data Infrastructure, Connectivity & Sovereign AI",
+      subtitle: "Trusted cloud, data and connectivity architectures for sensitive, regulated and enterprise AI workloads.",
       coverage: [
-        "National Cloud Computing Policy (NCCP) implementation and compliance",
-        "Data residency, sovereignty and cross-border transfer rules under PDPA",
-        "Subsea cable landings, regional backhaul and terrestrial dark fibre",
-        "Sovereign AI models and Malaysian linguistic/cultural dataset governance",
-        "Multi-cloud interconnectivity and low-latency financial exchange fabrics",
+        "Public, private, hybrid and multi-cloud",
+        "Malaysian cloud regions",
+        "Sovereign cloud and data residency",
+        "Storage and AI data platforms",
+        "Pipelines and integration",
+        "Fibre, subsea and interconnection",
+        "Edge AI",
+        "Workload portability and data governance",
       ],
     },
     {
       num: "04",
-      title: "Secure and production-scale enterprise AI",
-      subtitle: "Cyber Security Act 2024, model weight protection, zero trust, and reliability",
+      title: "AI Infrastructure Platforms, Operations, Security & Resilience",
+      subtitle: "The platform, orchestration, operational and security capabilities required to deploy and run AI infrastructure reliably at scale.",
       coverage: [
-        "Cyber Security Act 2024 compliance across Critical National Information Infrastructure",
-        "Securing AI model weights, training pipelines and fine-tuned enterprise checkpoints",
-        "Adversarial testing, data poisoning defense and prompt injection mitigation",
-        "Infrastructure identity, zero trust access for accelerated clusters and APIs",
-        "Operational resilience, failover engineering and high-availability architecture",
+        "Platform engineering, orchestration and containerisation",
+        "Kubernetes and GPU scheduling",
+        "Model serving",
+        "MLOps/LLMOps",
+        "Observability and performance",
+        "Workload security",
+        "Availability, incident response and recovery",
       ],
     },
+  ];
+
+  const crossCuttingThemes = [
+    { num: "1", title: "Government, Policy & Regulatory Governance" },
+    { num: "2", title: "Capital, Project Finance & Infrastructure Economics" },
+    { num: "3", title: "Trust, Security & Resilience by Design" },
+    { num: "4", title: "Sustainability & Resource Efficiency" },
+    { num: "5", title: "People, Skills & Operating Models" },
+    { num: "6", title: "Local Industry Development & Value Capture" },
   ];
 
   const toggle = (idx: number) => {
@@ -61,36 +80,56 @@ export default function PillarCards() {
   };
 
   return (
-    <div className="pillars-grid">
-      {pillars.map((p, idx) => {
-        const isOpen = openIndex === idx;
-        return (
-          <div key={idx} className={`pillar-card ${isOpen ? "open" : ""}`}>
-            <div className="pillar-header" onClick={() => toggle(idx)}>
-              <span className="pillar-index">{p.num}</span>
-              <div className="pillar-title-wrap">
-                <div className="pillar-title">{p.title}</div>
-                <div className="pillar-subtitle">{p.subtitle}</div>
+    <div>
+      <div className="pillars-grid">
+        {pillars.map((p, idx) => {
+          const isOpen = openIndex === idx;
+          return (
+            <div key={idx} className={`pillar-card ${isOpen ? "open" : ""}`}>
+              <div className="pillar-header" onClick={() => toggle(idx)}>
+                <span className="pillar-index">{p.num}</span>
+                <div className="pillar-title-wrap">
+                  <div className="pillar-title">{p.title}</div>
+                  <div className="pillar-subtitle">{p.subtitle}</div>
+                </div>
+                <div className="pillar-toggle-icon">
+                  <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
+                    <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+                  </svg>
+                </div>
               </div>
-              <div className="pillar-toggle-icon">
-                <svg width="12" height="8" viewBox="0 0 12 8" fill="none">
-                  <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-                </svg>
+              <div className="pillar-body">
+                <div className="pillar-body-inner">
+                  <div className="pillar-coverage-label">Key Areas</div>
+                  <ul className="pillar-coverage-list">
+                    {p.coverage.map((c, cIdx) => (
+                      <li key={cIdx}>{c}</li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             </div>
-            <div className="pillar-body">
-              <div className="pillar-body-inner">
-                <div className="pillar-coverage-label">Coverage &amp; Decisions</div>
-                <ul className="pillar-coverage-list">
-                  {p.coverage.map((c, cIdx) => (
-                    <li key={cIdx}>{c}</li>
-                  ))}
-                </ul>
-              </div>
+          );
+        })}
+      </div>
+
+      {/* Cross-Cutting Themes (Light Variant) */}
+      <div className="cross-cutting-band cross-cutting-light">
+        <div className="cross-cutting-header">
+          <span className="cross-cutting-kicker">CROSS-CUTTING THEMES</span>
+          <span className="cross-cutting-divider" aria-hidden="true">|</span>
+          <h3 className="cross-cutting-title">What connects all four pillars</h3>
+        </div>
+
+        <div className="cross-cutting-grid">
+          {crossCuttingThemes.map((theme) => (
+            <div key={theme.num} className="cross-cutting-item">
+              <span className="cross-cutting-num">{theme.num}.</span>
+              <span className="cross-cutting-text">{theme.title}</span>
             </div>
-          </div>
-        );
-      })}
+          ))}
+        </div>
+      </div>
     </div>
   );
 }
