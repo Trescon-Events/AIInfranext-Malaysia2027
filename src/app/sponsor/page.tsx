@@ -1,8 +1,9 @@
 import React from "react";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FindRowAccordion from "@/components/FindRowAccordion";
-import HubSpotForm from "@/components/HubSpotForm";
+import WhySponsorSection from "@/components/WhySponsorSection";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -23,9 +24,9 @@ export default function SponsorPage() {
               Malaysia approved US$22.8B in data-centre and cloud investments in the first half of 2026 alone. The enterprise workloads, compute architectures, power strategies and security frameworks that will define that capacity are being decided now.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap" }}>
-              <a href="#prospectus-form" className="btn btn-primary">
+              <Link href="/sponsor-enquiry/" className="btn btn-primary">
                 Enquire Now →
-              </a>
+              </Link>
               <span className="meta-line" style={{ color: "var(--aqua)" }}>20–21 July 2027 · Kuala Lumpur, Malaysia</span>
             </div>
           </div>
@@ -136,18 +137,7 @@ export default function SponsorPage() {
         </section>
         */}
 
-        <section className="section section-wash" id="prospectus-form">
-          <div className="container-narrow">
-            <HubSpotForm
-              portalId="2953901"
-              formId="b1e6d4f1-25f4-4b36-8d2a-23b1f65b82de"
-              region="na1"
-              title="Sponsor Onboarding"
-              subtitle="Complete the details below to onboard as a sponsor or request the comprehensive sponsorship prospectus."
-              followUpNote="We will review your requirements and follow up within two working days."
-            />
-          </div>
-        </section>
+        <WhySponsorSection />
       </main>
 
       <Footer />
