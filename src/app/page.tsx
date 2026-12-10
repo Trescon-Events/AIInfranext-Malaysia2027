@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StatRow from "@/components/StatRow";
 import MarketRealityTelemetry from "@/components/MarketRealityTelemetry";
-import WhatThisIsSection from "@/components/WhatThisIsSection";
+// import WhatThisIsSection from "@/components/WhatThisIsSection";
 import VirtualStageExperience from "@/components/VirtualStageExperience";
 import ConstituencyStack from "@/components/ConstituencyStack";
 import TwoDoorAttendance from "@/components/TwoDoorAttendance";
@@ -163,8 +163,9 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* S4 · What this is (With Ambient Stage Video Background & 3-Column Institutional Triptych) */}
+        {/* S4 · What this is — Hidden per request
         <WhatThisIsSection />
+        */}
 
         {/* S5 · The four pillars (Theatrical Stage Presentation from AI Infra Indonesia) */}
         <section className="section section-dark" style={{ padding: "64px 0" }}>
