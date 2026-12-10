@@ -26,7 +26,7 @@ export default function ConstituencyStack() {
       num: "GROUP 03",
       title: "Data centre, power and connectivity operators",
       desc: "Campus developers, colocation operators, national grid planners, energy stakeholders, subsea cable and telco network leaders.",
-      image: "/images/constituencies/constituency-03-datacenter-operators.webp",
+      image: "/images/constituencies/03-curated-technology-showcases.webp",
       alt: "Data centre, power and connectivity operators",
       tags: ["High-Density Racks", "Liquid Cooling", "Grid & Power"],
     },
