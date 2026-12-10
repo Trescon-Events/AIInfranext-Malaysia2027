@@ -24,7 +24,7 @@ export default function SponsorPage() {
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "16px", flexWrap: "wrap" }}>
               <a href="#prospectus-form" className="btn btn-primary">
-                Request the sponsorship prospectus →
+                Enquire Now →
               </a>
               <span className="meta-line" style={{ color: "var(--aqua)" }}>20–21 July 2027 · Kuala Lumpur, Malaysia</span>
             </div>
@@ -48,11 +48,11 @@ export default function SponsorPage() {
             <h2>Five groups. Your buyers are across all of them.</h2>
 
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "16px", margin: "28px 0" }}>
-              <div className="card"><b>1. Workload Owners</b>CIOs, CTOs, CISOs, Heads of AI &amp; Infrastructure specifying production compute</div>
-              <div className="card"><b>2. Compute Providers</b>Hyperscalers, GPU clouds and accelerated infrastructure architects</div>
-              <div className="card"><b>3. Facility Operators</b>Campus developers, colocation operators, national grid planners</div>
-              <div className="card"><b>4. Government &amp; Agencies</b>National AI Office, CyberSecurity Malaysia, MIDA, digital regulators</div>
-              <div className="card"><b>5. Capital Partners</b>Sovereign wealth funds, private equity, infrastructure project finance</div>
+              <div className="card"><b style={{ display: "block", marginBottom: "6px" }}>1. Workload Owners</b>CIOs, CTOs, CISOs, Heads of AI &amp; Infrastructure specifying production compute</div>
+              <div className="card"><b style={{ display: "block", marginBottom: "6px" }}>2. Compute Providers</b>Hyperscalers, GPU clouds and accelerated infrastructure architects</div>
+              <div className="card"><b style={{ display: "block", marginBottom: "6px" }}>3. Facility Operators</b>Campus developers, colocation operators, national grid planners</div>
+              <div className="card"><b style={{ display: "block", marginBottom: "6px" }}>4. Government, Ministries &amp; Agencies</b>Ministries, National AI Office, CyberSecurity Malaysia, MIDA, digital regulators</div>
+              <div className="card"><b style={{ display: "block", marginBottom: "6px" }}>5. Capital Partners</b>Sovereign wealth funds, private equity, infrastructure project finance</div>
             </div>
 
             <div className="stat-grid" style={{ boxShadow: "none", marginTop: "32px" }}>
@@ -79,6 +79,7 @@ export default function SponsorPage() {
           </div>
         </section>
 
+        {/* Seven ways to participate — Hidden per request
         <section className="section section-wash">
           <div className="container">
             <h2>Seven ways to participate</h2>
@@ -140,6 +141,7 @@ export default function SponsorPage() {
             </p>
           </div>
         </section>
+        */}
 
         <section className="section section-wash" id="prospectus-form">
           <div className="container-narrow">
