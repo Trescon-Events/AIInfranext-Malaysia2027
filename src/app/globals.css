@@ -1395,6 +1395,10 @@ code {
   color: var(--luminous-aqua);
 }
 
+.door-card-delegate h3 {
+  color: #FFFFFF;
+}
+
 .door-desc {
   font-size: 15px;
   line-height: 1.6;

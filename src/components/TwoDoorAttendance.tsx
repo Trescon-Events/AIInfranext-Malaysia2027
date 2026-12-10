@@ -8,8 +8,9 @@ export default function TwoDoorAttendance() {
       <div className="door-card door-card-delegate">
         <div>
           <span className="door-pill door-pill-cyan">By invitation &amp; application</span>
-          <div className="door-price" style={{ color: "var(--aqua)" }}>Complimentary</div>
-          <h3>Delegate Pass (Complimentary by Invitation)</h3>
+          <h3 style={{ color: "#FFFFFF", fontSize: "24px", fontWeight: 800, lineHeight: 1.25, marginBottom: "12px" }}>
+            Delegate Pass (Complimentary by Invitation)
+          </h3>
           <p className="door-desc">
             Reserved for enterprise and government leaders with active deployment, cloud, or infrastructure budgets.
           </p>
