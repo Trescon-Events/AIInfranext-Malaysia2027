@@ -2,13 +2,92 @@ import React from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FormCard from "@/components/FormCard";
-import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Exhibit",
   description: "Same room. Same enterprise buyers. Entry-level investment. Reserve your exhibition space at AI InfraNext | Malaysia 2027.",
 };
+
+const packageInclusions = [
+  {
+    num: "01",
+    tag: "FLOOR",
+    title: "4 SQM Raw Space",
+    desc: "Allocated space on the main showcase floor. Booth build not included, framed intentionally to keep entry costs accessible.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="4" width="16" height="16" rx="2" />
+        <path d="M4 12h16M12 4v16" strokeDasharray="2 2" opacity="0.6" />
+        <path d="M8 8h2v2H8zM14 14h2v2h-2z" />
+      </svg>
+    ),
+  },
+  {
+    num: "02",
+    tag: "ACCESS",
+    title: "4 Conference Passes",
+    desc: "Full access for your sales, technical and executive team across both summit days.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="4" y="5" width="16" height="15" rx="2" />
+        <path d="M9 3v4M15 3v4" />
+        <circle cx="10" cy="12" r="2" />
+        <path d="M7.5 17a3 3 0 0 1 5 0M15 11h2.5M15 14.5h2.5" />
+      </svg>
+    ),
+  },
+  {
+    num: "03",
+    tag: "DIGITAL",
+    title: "Digital & Web Visibility",
+    desc: "Company profile, logo and website link retained on the official summit site for six months.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M3 12h18" />
+        <path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+      </svg>
+    ),
+  },
+  {
+    num: "04",
+    tag: "VENUE",
+    title: "On-Site Branding",
+    desc: "Logo featured across exhibition directional signage, event guide and holding screens.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="3" y="4" width="18" height="12" rx="2" />
+        <path d="M8 20h8M12 16v4" />
+        <path d="M7 9h5M7 12h10" />
+      </svg>
+    ),
+  },
+  {
+    num: "05",
+    tag: "REPORT",
+    title: "Infopack & Report Listing",
+    desc: "Exhibitor branding inside the pre-event infopack and the post-summit market report.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M6 3h9l5 5v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" />
+        <path d="M14 3v5h5M8.5 13h7M8.5 16.5h4.5" />
+      </svg>
+    ),
+  },
+  {
+    num: "06",
+    tag: "REACH",
+    title: "Social Announcement",
+    desc: "Combined social media announcement welcoming confirmed exhibitors to summit channels.",
+    icon: (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M3 11v2a2 2 0 0 0 2 2h2l5 4V5L7 9H5a2 2 0 0 0-2 2z" />
+        <path d="M16 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11" />
+      </svg>
+    ),
+  },
+];
 
 export default function ExhibitPage() {
   return (
@@ -54,41 +133,61 @@ export default function ExhibitPage() {
           </div>
         </section>
 
-        <section className="section section-wash">
-          <div className="container">
-            <h2>Everything in the package</h2>
-            <p style={{ marginBottom: "28px" }}>Designed to deliver maximum commercial return with zero unnecessary exhibition overhead.</p>
-
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "20px" }}>
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>4 SQM Raw Space</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Allocated space on the main showcase floor. Booth build not included, framed intentionally to keep entry costs accessible.</p>
+        <section className="exhibit-pkg-section">
+          <div className="exhibit-pkg-bg-grid" aria-hidden="true"></div>
+          <div className="container" style={{ position: "relative", zIndex: 2 }}>
+            <div className="exhibit-pkg-header">
+              <div className="exhibit-pkg-heading-col">
+                <h2 className="exhibit-pkg-title">Everything in the package</h2>
+                <p className="exhibit-pkg-lead">
+                  Designed to deliver maximum commercial return with zero unnecessary exhibition overhead.
+                </p>
               </div>
 
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>4 Conference Passes</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Full access for your sales, technical and executive team across both summit days.</p>
+              <div className="exhibit-pkg-specs" aria-label="Package specifications">
+                <div className="exhibit-pkg-spec">
+                  <span className="exhibit-pkg-spec-val">4 SQM</span>
+                  <span className="exhibit-pkg-spec-lbl">Floor Space</span>
+                </div>
+                <div className="exhibit-pkg-spec-divider" aria-hidden="true"></div>
+                <div className="exhibit-pkg-spec">
+                  <span className="exhibit-pkg-spec-val">4</span>
+                  <span className="exhibit-pkg-spec-lbl">Team Passes</span>
+                </div>
+                <div className="exhibit-pkg-spec-divider" aria-hidden="true"></div>
+                <div className="exhibit-pkg-spec">
+                  <span className="exhibit-pkg-spec-val">6 MO</span>
+                  <span className="exhibit-pkg-spec-lbl">Web Presence</span>
+                </div>
               </div>
+            </div>
 
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>Digital &amp; Web Visibility</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Company profile, logo and website link retained on the official summit site for six months.</p>
-              </div>
+            <div className="exhibit-pkg-grid">
+              {packageInclusions.map((item) => (
+                <article key={item.num} className="exhibit-pkg-card">
+                  <div className="exhibit-pkg-bar" aria-hidden="true"></div>
+                  <div className="exhibit-pkg-card-head">
+                    <div className="exhibit-pkg-icon" aria-hidden="true">
+                      {item.icon}
+                    </div>
+                    <span className="exhibit-pkg-meta">
+                      {item.num} · {item.tag}
+                    </span>
+                  </div>
+                  <h3 className="exhibit-pkg-card-title">{item.title}</h3>
+                  <p className="exhibit-pkg-card-desc">{item.desc}</p>
+                </article>
+              ))}
+            </div>
 
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>On-Site Branding</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Logo featured across exhibition directional signage, event guide and holding screens.</p>
+            <div className="exhibit-pkg-footer">
+              <div className="exhibit-pkg-footer-note">
+                <span className="exhibit-pkg-dot" aria-hidden="true"></span>
+                <span>All six deliverables included in the standard exhibition allocation — direct floor access to 500+ vetted buyers.</span>
               </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>Infopack &amp; Report Listing</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Exhibitor branding inside the pre-event infopack and the post-summit market report.</p>
-              </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "6px" }}>Social Announcement</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>Combined social media announcement welcoming confirmed exhibitors to summit channels.</p>
-              </div>
+              <a href="#exhibit-form" className="btn btn-primary exhibit-pkg-cta">
+                Reserve your space →
+              </a>
             </div>
           </div>
         </section>
