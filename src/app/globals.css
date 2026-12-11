@@ -4490,17 +4490,167 @@ form[class*="hs-form-"] {
 }
 
 .mm-buyer-stage {
-  background: rgba(7, 20, 48, 0.72);
+  --mm-mx: 65%;
+  --mm-my: 45%;
+  background: rgba(7, 20, 48, 0.78);
   border: 1px solid rgba(46, 232, 209, 0.45);
   border-radius: 20px;
   padding: 36px 40px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 20px;
   position: relative;
   overflow: hidden;
   backdrop-filter: blur(20px);
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.12);
+}
+
+.mm-stage-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 210, 238, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 210, 238, 0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mm-stage-spotlight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    380px circle at var(--mm-mx) var(--mm-my),
+    rgba(46, 232, 209, 0.16) 0%,
+    rgba(0, 71, 255, 0.08) 45%,
+    transparent 74%
+  );
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+.mm-interactive-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.mm-stage-content,
+.mm-stage-visual,
+.mm-stage-footer {
+  position: relative;
+  z-index: 2;
+}
+
+.mm-stage-visual {
+  flex: 1;
+  min-height: 185px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(2, 7, 28, 0.48);
+  border: 1px solid rgba(46, 232, 209, 0.18);
+  padding: 14px 18px 10px;
+  backdrop-filter: blur(6px);
+  animation: mmFadeSlideIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.mm-buyer-stage:hover .mm-stage-visual {
+  border-color: rgba(46, 232, 209, 0.34);
+  background: rgba(2, 7, 28, 0.56);
+}
+
+.mm-visual-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.mm-visual-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #2EE8D1;
+  text-transform: uppercase;
+}
+
+.mm-visual-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #2EE8D1;
+  box-shadow: 0 0 8px #2EE8D1;
+  animation: mmSvgPulse 1.8s infinite ease-in-out;
+}
+
+.mm-visual-hint {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  color: #64748B;
+  text-transform: uppercase;
+}
+
+.mm-schematic-svg {
+  width: 100%;
+  height: 142px;
+  display: block;
+}
+
+.mm-svg-flow {
+  animation: mmDashFlow 3.5s linear infinite;
+}
+
+.mm-svg-flow-rev {
+  animation: mmDashFlowRev 4s linear infinite;
+}
+
+.mm-svg-pulse {
+  animation: mmSvgPulse 2.2s ease-in-out infinite;
+}
+
+.mm-svg-spin {
+  transform-origin: 280px 75px;
+  animation: mmSpin 18s linear infinite;
+}
+
+.mm-svg-spin-rev {
+  transform-origin: 280px 75px;
+  animation: mmSpin 12s linear infinite reverse;
+}
+
+@keyframes mmDashFlow {
+  from { stroke-dashoffset: 44; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes mmDashFlowRev {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: 44; }
+}
+
+@keyframes mmSvgPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@keyframes mmSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 .mm-buyer-stage::after {
@@ -4609,7 +4759,7 @@ form[class*="hs-form-"] {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 32px;
+  margin-bottom: 4px;
 }
 
 .mm-persona-chip {
