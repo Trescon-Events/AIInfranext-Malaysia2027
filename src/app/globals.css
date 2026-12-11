@@ -1042,16 +1042,19 @@ code {
 
 .pillar-header {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
   justify-content: space-between;
+  gap: 24px;
   cursor: pointer;
   user-select: none;
 }
 
 .pillar-title-wrap {
+  flex: 1;
+  min-width: 0;
   display: flex;
-  align-items: baseline;
-  gap: 20px;
+  flex-direction: column;
+  gap: 6px;
 }
 
 .pillar-num {
@@ -1065,6 +1068,7 @@ code {
 .pillar-title {
   font-size: 20px;
   font-weight: 700;
+  line-height: 1.3;
   color: var(--navy);
   margin: 0;
 }
@@ -2136,14 +2140,34 @@ select.form-control option,
   font-family: var(--mono);
   font-size: 22px;
   font-weight: 800;
+  line-height: 1.3;
   color: var(--cyan);
+  min-width: 38px;
+  padding-top: 1px;
   flex-shrink: 0;
 }
 
 .pillar-subtitle {
-  font-size: 13.5px;
+  font-size: 14.5px;
+  line-height: 1.55;
   color: var(--grey);
   margin-top: 2px;
+}
+
+@media (max-width: 640px) {
+  .pillar-card {
+    padding: 22px 20px;
+  }
+  .pillar-header {
+    gap: 16px;
+  }
+  .pillar-index {
+    font-size: 19px;
+    min-width: 30px;
+  }
+  .pillar-title {
+    font-size: 17.5px;
+  }
 }
 
 .pillar-toggle-icon {
