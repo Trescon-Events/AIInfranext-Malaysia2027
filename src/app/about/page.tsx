@@ -46,7 +46,7 @@ export default function AboutPage() {
           </div>
           <div className="hero-overlay" style={{ zIndex: 1 }}></div>
           <div className="container" style={{ position: "relative", zIndex: 2 }}>
-            <h1 style={{ color: "#FFFFFF", marginBottom: "18px" }}>From infrastructure capacity to enterprise value</h1>
+            <h1 style={{ color: "#FFFFFF", marginBottom: "22px" }}>From infrastructure capacity to enterprise value</h1>
             <p style={{ fontSize: "18px", color: "#C9DCEC", maxWidth: "76ch", lineHeight: 1.6 }}>
               Malaysia has approved tens of billions in data-centre and cloud investments. AI InfraNext exists for the executive decisions that connect that capacity to enterprise production.
             </p>

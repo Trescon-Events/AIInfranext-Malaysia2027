@@ -170,7 +170,7 @@ export default function VirtualStageExperience() {
           <div style={{ fontFamily: "var(--mono)", fontSize: "11px", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.12em", color: "var(--aqua)", marginBottom: "8px" }}>
             Programme
           </div>
-          <h2 style={{ fontSize: "36px", fontWeight: 800, color: "#FFFFFF", lineHeight: 1.2, letterSpacing: "-0.02em", marginBottom: "10px" }}>
+          <h2 style={{ fontSize: "36px", fontWeight: 800, color: "#FFFFFF", lineHeight: 1.26, letterSpacing: "-0.02em", marginBottom: "16px" }}>
             Four Pillars. One infrastructure ecosystem. Two days.
           </h2>
           <p style={{ fontSize: "16px", color: "#C9DCEC", maxWidth: "760px", lineHeight: 1.6, margin: 0 }}>

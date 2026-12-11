@@ -118,29 +118,32 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 h1, h2, h3, h4, h5, h6 {
   color: var(--navy);
   font-weight: 700;
-  line-height: 1.20;
+  line-height: 1.26;
   letter-spacing: -0.02em;
   text-transform: none;
+  text-wrap: balance;
 }
 
 h1 {
   font-size: clamp(34px, 4.4vw, 56px);
   font-weight: 800;
-  line-height: 1.12;
+  line-height: 1.22;
   letter-spacing: -0.03em;
+  margin-bottom: 22px;
 }
 
 h2 {
   font-size: clamp(24px, 3vw, 36px);
   font-weight: 700;
-  line-height: 1.22;
-  margin-bottom: 16px;
+  line-height: 1.28;
+  margin-bottom: 20px;
 }
 
 h3 {
   font-size: clamp(19px, 2vw, 24px);
   font-weight: 700;
-  margin-bottom: 10px;
+  line-height: 1.32;
+  margin-bottom: 12px;
 }
 
 h4 {
@@ -796,10 +799,11 @@ code {
 .hero-h1 {
   font-size: clamp(38px, 5.2vw, 64px);
   font-weight: 800;
-  line-height: 1.08;
+  line-height: 1.18;
   letter-spacing: -0.03em;
   color: #FFFFFF;
-  margin-bottom: 24px;
+  margin-bottom: 26px;
+  text-wrap: balance;
 }
 
 .hero-sub {
@@ -1286,7 +1290,7 @@ code {
 
 .cta-band-content h2 {
   font-size: clamp(26px, 3.2vw, 36px);
-  margin-bottom: 10px;
+  margin-bottom: 14px;
 }
 
 .cta-band-primary h2 {
@@ -2313,7 +2317,7 @@ select.form-control option,
   color: #FFFFFF;
   margin: 0;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.28;
 }
 
 /* Interleaved Depth Speaker Carousel */
@@ -3357,10 +3361,10 @@ form[class*="hs-form-"] {
 .speaking-heading {
   font-size: clamp(26px, 2.7vw, 34px);
   font-weight: 800;
-  line-height: 1.18;
+  line-height: 1.24;
   letter-spacing: -0.02em;
   color: var(--navy);
-  margin: 0 0 16px;
+  margin: 0 0 20px;
 }
 
 .speaking-lead {
@@ -3581,9 +3585,9 @@ form[class*="hs-form-"] {
   font-size: clamp(28px, 3vw, 38px);
   font-weight: 800;
   color: #FFFFFF;
-  line-height: 1.15;
+  line-height: 1.22;
   letter-spacing: -0.02em;
-  margin: 0 0 14px;
+  margin: 0 0 18px;
 }
 
 .briefing-lead {
@@ -3985,12 +3989,12 @@ form[class*="hs-form-"] {
 .wmwn-title-primary {
   font-size: 38px;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.24;
   letter-spacing: -0.03em;
   background: linear-gradient(180deg, #FFFFFF 20%, #CBD5E1 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  margin: 0 0 8px;
+  margin: 0 0 12px;
 }
 
 .wmwn-title-sub {
@@ -4400,8 +4404,8 @@ form[class*="hs-form-"] {
   font-size: 36px;
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.15;
-  margin: 0 0 10px;
+  line-height: 1.24;
+  margin: 0 0 14px;
   background: linear-gradient(180deg, #FFFFFF 25%, #CBD5E1 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -4703,9 +4707,10 @@ form[class*="hs-form-"] {
 .mm-stage-title {
   font-size: 30px;
   font-weight: 800;
+  line-height: 1.24;
   letter-spacing: -0.02em;
   color: #FFFFFF;
-  margin: 0 0 16px;
+  margin: 0 0 18px;
 }
 
 .mm-mandate-block {
@@ -4871,9 +4876,9 @@ form[class*="hs-form-"] {
   font-size: clamp(28px, 3.4vw, 42px);
   font-weight: 800;
   color: #FFFFFF;
-  line-height: 1.18;
+  line-height: 1.24;
   letter-spacing: -0.025em;
-  margin: 0 0 14px;
+  margin: 0 0 18px;
   text-align: center;
 }
 

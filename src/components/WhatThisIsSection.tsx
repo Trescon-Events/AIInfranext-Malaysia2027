@@ -121,7 +121,7 @@ export default function WhatThisIsSection() {
 
       <div className="container" style={{ position: "relative", zIndex: 10 }}>
         <div style={{ maxWidth: "800px", marginBottom: "40px" }}>
-          <h2 style={{ fontSize: "36px", fontWeight: 800, color: "#FFFFFF", lineHeight: 1.2, marginBottom: "16px", letterSpacing: "-0.02em", textShadow: "0 2px 14px rgba(2, 7, 28, 0.9)" }}>
+          <h2 style={{ fontSize: "36px", fontWeight: 800, color: "#FFFFFF", lineHeight: 1.26, marginBottom: "20px", letterSpacing: "-0.02em", textShadow: "0 2px 14px rgba(2, 7, 28, 0.9)" }}>
             Not an AI conference. Not a data centre show.
           </h2>
           <p style={{ fontSize: "18px", color: "#E2E8F0", lineHeight: 1.6, marginBottom: "8px", textShadow: "0 2px 10px rgba(2, 7, 28, 0.85)" }}>
