@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 // import PillarCards from "@/components/PillarCards";
 import WhyMalaysiaForces from "@/components/WhyMalaysiaForces";
+import DistinctionSlider from "@/components/DistinctionSlider";
 import TwoDoorAttendance from "@/components/TwoDoorAttendance";
 import CtaTwinBands from "@/components/CtaTwinBands";
 import { getAssetPath } from "@/lib/assets";
@@ -83,50 +84,8 @@ export default function AboutPage() {
         {/* S4 · The market case — 4 Forces Converging */}
         <WhyMalaysiaForces />
 
-        {/* S5 · What this is not */}
-        <section className="section section-wash">
-          <div className="container">
-            <h2>The distinction we are drawing</h2>
-            <p style={{ marginBottom: "28px" }}>AI InfraNext enforces strict editorial boundaries to preserve actionable executive value.</p>
-
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "20px" }}>
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "8px" }}>Not a general AI adoption conference</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
-                  The issue is not whether enterprises should use AI. It is what infrastructure must be engineered, powered and secured to deploy it in production.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "8px" }}>Not a data centre real-estate showcase</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
-                  Facilities, power and cooling are evaluated strictly as they relate to AI workload density and enterprise demand, not as passive property assets.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "8px" }}>Not a policy advocacy lobby</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
-                  Government participate as vital ecosystem partners. The summit does not lobby for specific commercial regulatory outcomes.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "8px" }}>Not an uncapped vendor exhibition</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
-                  Editorial control of the agenda sits strictly with Trescon. Sponsor speaking positions are capped to protect agenda independence.
-                </p>
-              </div>
-
-              <div style={{ background: "var(--paper)", border: "1px solid var(--line)", borderRadius: "var(--radius)", padding: "24px" }}>
-                <h3 style={{ fontSize: "17px", color: "var(--navy)", marginBottom: "8px" }}>Not a general consumer crowd</h3>
-                <p style={{ fontSize: "13.5px", color: "var(--grey)", margin: 0 }}>
-                  Delegate qualification is strictly enforced. Verified executive relevance is the only metric.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* S5 · What this is not (Single-row slider with icons) */}
+        <DistinctionSlider />
 
         {/* S6 · Four Pillars Expanded — Hidden per request
         <section className="section section-light">
